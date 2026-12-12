@@ -1,0 +1,39 @@
+# /// script
+# requires-python = ">=3.11"
+# ///
+"""p06 채점 — 안전재고 미만 SKU 집합이 정확히 같으면 PASS(코드 대소문자·공백은 관대). 규약: docs/requirements.md §통과 조건."""
+import argparse, json, sys
+from pathlib import Path
+
+sys.path[:0] = [next(str(c) for d in Path(__file__).resolve().parents for c in (d, d / "src") if (c / "jarvisthon" / "judge").is_dir())]  # 서버 묶음 뿌리 또는 레포 src/ — 위로 올라가며 처음 만나는 jarvisthon/judge
+from jarvisthon.judge.common import FormatError, finish, load_submission, need  # noqa: E402
+from jarvisthon.judge.common import norm_code, norm_name, to_float, to_int, trap_reasons  # noqa: E402
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--answer", required=True)
+    ap.add_argument("--submission", required=True)
+    ap.add_argument("--part", choices=["all", "p06"], default="all")  # 질문 하나 — 문항 번호 p06
+    ap.add_argument("--verbose", action="store_true")
+    a = ap.parse_args()
+    ans = json.load(open(a.answer, encoding="utf-8"))
+    why = []
+    try:
+        sub = load_submission(a.submission)
+        skus = need(sub, "skus")
+        if not isinstance(skus, list):
+            raise FormatError("skus가 목록이 아님")
+        got = {norm_code(s) for s in skus}
+    except FormatError as e:
+        return finish([], a.verbose, fmt=f"제출 형식 오류: {e}")
+    want = set(ans["skus"])
+    if got != want:
+        why.append(f"빠짐 {len(want - got)}개 {sorted(want - got)[:5]} / 잘못 넣음 {len(got - want)}개 {sorted(got - want)[:5]}")
+    if why:
+        why = trap_reasons(ans, sub) + why
+    return finish(why, a.verbose)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

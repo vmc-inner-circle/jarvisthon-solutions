@@ -1,0 +1,31 @@
+{
+ "id": "p05",
+ "slug": "meeting-context",
+ "title": "바이브컴퍼니 3개월치 회의록, 누가 뭘 맡고 있죠?",
+ "author": "조명근",
+ "type": "T3",
+ "parts": {
+  "p05": {
+   "ask": "questions.json의 Q1",
+   "difficulty": "초급",
+   "answer": {
+    "answers": "records{sku: code, pm: name, date: code}"
+   }
+  },
+  "p42": {
+   "ask": "questions.json의 Q2",
+   "difficulty": "초급",
+   "time_limit_sec": 121,
+   "answer": {
+    "answers": "map<name, int>"
+   }
+  },
+  "p43": {
+   "ask": "questions.json의 Q3",
+   "difficulty": "왕초보",
+   "answer": {
+    "answers": "map<code, name>"
+   }
+  }
+ }
+}

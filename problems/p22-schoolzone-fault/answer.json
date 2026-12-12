@@ -1,0 +1,83 @@
+{
+ "results": [
+  {
+   "case": "C01",
+   "judgment": "SC-07",
+   "outcome": "GUILTY",
+   "seconds": 0,
+   "speed_kmh": 32.7
+  },
+  {
+   "case": "C02",
+   "judgment": "SC-01",
+   "outcome": "NOT_GUILTY",
+   "seconds": 0.535,
+   "speed_kmh": 0
+  },
+  {
+   "case": "C03",
+   "judgment": "SC-24",
+   "outcome": "FAULT_20_80",
+   "seconds": 0,
+   "speed_kmh": 0
+  },
+  {
+   "case": "C04",
+   "judgment": "SC-15",
+   "outcome": "GUILTY",
+   "seconds": 3.3,
+   "speed_kmh": 0
+  },
+  {
+   "case": "C05",
+   "judgment": "SC-21",
+   "outcome": "FAULT_30_70",
+   "seconds": 0,
+   "speed_kmh": 27
+  },
+  {
+   "case": "C06",
+   "judgment": "SC-16",
+   "outcome": "GUILTY",
+   "seconds": 0,
+   "speed_kmh": 70
+  },
+  {
+   "case": "C07",
+   "judgment": "SC-03",
+   "outcome": "NOT_GUILTY",
+   "seconds": 0,
+   "speed_kmh": 18
+  },
+  {
+   "case": "C08",
+   "judgment": "SC-06",
+   "outcome": "GUILTY",
+   "seconds": 0,
+   "speed_kmh": 0
+  },
+  {
+   "case": "C09",
+   "judgment": "SC-12",
+   "outcome": "GUILTY",
+   "seconds": 0,
+   "speed_kmh": 30
+  },
+  {
+   "case": "C10",
+   "judgment": "SC-02",
+   "outcome": "NOT_GUILTY",
+   "seconds": 2.0,
+   "speed_kmh": 25.78
+  }
+ ],
+ "_grading": {
+  "fixed": [
+   "SC-01",
+   "SC-07",
+   "SC-16",
+   "SC-21",
+   "SC-24"
+  ]
+ }
+}

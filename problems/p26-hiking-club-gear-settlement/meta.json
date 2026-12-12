@@ -1,0 +1,42 @@
+{
+ "id": "p26",
+ "slug": "hiking-club-gear-settlement",
+ "title": "능선산악회 11월, 회비와 공동구매를 함께 정산한대요",
+ "author": "자비스톤 운영진",
+ "type": "T4",
+ "parts": {
+  "p26": {
+   "ask": "정산규칙 공지(정정 답장 포함)와 회원 명단을 기준으로, 11월 월회비를 내지 않아도 되는 회원의 이름 목록과 11월 월회비 부과 총액(원)을 구하시오.",
+   "difficulty": "초급",
+   "answer": {
+    "fee_exempt_members": "set<name>",
+    "november_fee_total": "int"
+   }
+  },
+  "p86": {
+   "ask": "사이즈 변경을 알린 7명 각각에 대해 변경 마감 전 마지막 유효 요청을 대화방 캡처에서 찾아 바이브컴퍼니 최종주문서와 비교하고, 주문서의 품목·사이즈가 유효 요청과 다른 회원의 이름과 그 회원이 받아야 할 최종 사이즈(품목별)를 구하시오.",
+   "difficulty": "중급",
+   "answer": {
+    "mismatched_members": "set<name>",
+    "correct_sizes": "map<name, map<text, text>>"
+   }
+  },
+  "p87": {
+   "ask": "규칙에 따라 회원별 회비와 장비비(대형 할증·단체할인 배분 반영, 품절 취소분 제외)를 확정하고 통장 입금과 대조했을 때, 추가로 내야 하는 회원과 돌려받아야 하는 회원 각각의 이름과 금액(원)을 구하시오.",
+   "difficulty": "고급",
+   "answer": {
+    "members_owing": "map<name, int>",
+    "members_refund": "map<name, int>"
+   }
+  },
+  "p88": {
+   "ask": "통장 11월 입금 합계 중 회원 납부로 볼 수 없는 거래의 행 번호(머리글 제외 1번부터)를 모두 찾고, 회원 전체 과부족 순합계(원, 더 내야 할 금액 양수)와 바이브컴퍼니 최종 청구액에서 품절 환불을 뺀 순지급액(원)을 구하시오.",
+   "difficulty": "고급",
+   "answer": {
+    "non_member_rows": "set<int>",
+    "net_shortfall_total": "int",
+    "vendor_net_payable": "int"
+   }
+  }
+ }
+}

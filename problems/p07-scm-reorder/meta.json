@@ -1,0 +1,17 @@
+{
+ "id": "p07",
+ "slug": "scm-reorder",
+ "title": "안전재고까지 채우는 발주서",
+ "author": "조명근",
+ "type": "T1",
+ "parts": {
+  "p07": {
+   "ask": "안전재고까지 채우는 SKU별 추가 발주 수량",
+   "difficulty": "중급",
+   "time_limit_sec": 138,
+   "answer": {
+    "orders": "map<code, int>"
+   }
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "p03",
+ "slug": "locked-handover",
+ "title": "퇴사자가 잠가 둔 인수인계 엑셀",
+ "author": "조명근",
+ "type": "T1",
+ "parts": {
+  "p03": {
+   "ask": "10월 전체 매출 합계(원)와 전체 거래처 수(여러 지점과 거래하는 곳은 하나로)",
+   "difficulty": "왕초보",
+   "answer": {
+    "total_sales": "int",
+    "client_count": "int"
+   }
+  },
+  "p10": {
+   "ask": "미수금 합계가 가장 큰 지점",
+   "difficulty": "왕초보",
+   "answer": {
+    "top_receivable_branch": "branch"
+   }
+  }
+ }
+}

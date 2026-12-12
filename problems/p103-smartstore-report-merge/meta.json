@@ -1,0 +1,51 @@
+{
+  "id": "p103",
+  "slug": "smartstore-report-merge",
+  "title": "스마트스토어 리포트 통합",
+  "author": "조명근",
+  "type": "T1",
+  "parts": {
+    "p103": {
+      "ask": "정상 처리된 주문번호를 전부 뽑아 주세요.",
+      "difficulty": "초급",
+      "answer": {
+        "valid_order_ids": "set<code>"
+      }
+    },
+    "p104": {
+      "ask": "상품별로 실제 팔린 수량을 합쳐 주세요.",
+      "difficulty": "초급",
+      "answer": {
+        "units_by_product": "map<code,int>"
+      }
+    },
+    "p105": {
+      "ask": "상품별 순매출을 원 단위로 계산해 주세요.",
+      "difficulty": "초급",
+      "answer": {
+        "net_sales_by_product": "map<code,int>"
+      }
+    },
+    "p106": {
+      "ask": "판매처별 순매출을 원 단위로 합쳐 주세요.",
+      "difficulty": "초급",
+      "answer": {
+        "net_sales_by_channel": "map<code,int>"
+      }
+    },
+    "p107": {
+      "ask": "날짜별 순매출을 원 단위로 정리해 주세요.",
+      "difficulty": "초급",
+      "answer": {
+        "net_sales_by_date": "map<code,int>"
+      }
+    },
+    "p108": {
+      "ask": "집계에서 빠진 행의 행ID와 사유를 모두 적어 주세요.",
+      "difficulty": "초급",
+      "answer": {
+        "excluded_rows": "map<code,text>"
+      }
+    }
+  }
+}

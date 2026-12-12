@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" width="180" height="120">
+  <!-- KPI 카드 template -->
+  <!-- 참가자 사용법: 지표명·값·단위를 seed 데이터로 채움 -->
+  <rect x="0" y="0" width="180" height="120" rx="12" fill="#16161B" stroke="#23232A" stroke-width="2"/>
+
+  <!-- 강조 바 (amber) -->
+  <rect x="0" y="0" width="180" height="6" fill="#FFB020"/>
+
+  <!-- 지표명 (참가자가 seed 데이터로 채움) -->
+  <text x="81" y="30" font-family="Geist, sans-serif" font-size="14" font-weight="700" fill="#EDEDED" text-anchor="middle">지표명</text>
+
+  <!-- 값 (참가자가 seed 데이터로 채움) -->
+  <text x="81" y="65" font-family="Geist Mono, monospace" font-size="36" font-weight="700" fill="#FFB020" text-anchor="middle">값</text>
+
+  <!-- 단위/보조 (참가자가 seed 데이터로 채움, 선택) -->
+  <text x="81" y="95" font-family="Geist, sans-serif" font-size="12" fill="#9A9AA5" text-anchor="middle">단위</text>
+</svg>

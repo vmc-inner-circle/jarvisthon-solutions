@@ -1,0 +1,26 @@
+{
+ "id": "p98",
+ "slug": "rooftop-run",
+ "title": "옥상 배달 1라운드, 누가 가장 빨리 완주하나",
+ "author": "최수민",
+ "type": "T5",
+ "parts": {
+  "p98": {
+   "ask": "브라우저 게임 「옥상 배달」 1라운드를 완주해 완료코드를 낸다 — 완주 기록이 빠른 팀 순으로 점수",
+   "difficulty": "중급",
+   "answer": {
+    "완료코드": "text",
+    "세션ID": "text"
+   },
+   "scoring": {
+    "kind": "time_rank",
+    "points": [
+     7,
+     5,
+     3,
+     1
+    ]
+   }
+  }
+ }
+}

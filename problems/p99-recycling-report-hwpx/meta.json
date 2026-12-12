@@ -1,0 +1,16 @@
+{
+ "id": "p99",
+ "slug": "recycling-report-hwpx",
+ "title": "11월 재활용 실적 보고서가 아직 비어 있어요",
+ "author": "최수민",
+ "type": "T6",
+ "parts": {
+  "p99": {
+   "ask": "서식(HWPX)의 빈칸을 채운 11월분 재활용 실적 보고서 파일",
+   "difficulty": "왕초보",
+   "answer": {
+    "file": "text"
+   }
+  }
+ }
+}

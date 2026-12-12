@@ -1,0 +1,16 @@
+{
+  "id": "p102",
+  "slug": "newyear-hansik-infographic",
+  "title": "신년 사업 기획: 어떤 한국 음식을 홍보할까",
+  "author": "조명근",
+  "type": "T6",
+  "parts": {
+    "p102": {
+      "ask": "1분 브리핑용 인포그래픽 한 장으로 대표 한국 음식을 정해 발표하세요.",
+      "difficulty": "왕초보",
+      "answer": {
+        "svg": "text"
+      }
+    }
+  }
+}

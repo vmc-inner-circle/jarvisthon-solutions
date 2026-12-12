@@ -1,0 +1,43 @@
+{
+ "id": "p25",
+ "slug": "goods-groupbuy-refund-audit",
+ "title": "굿즈 공구 총대가 일요일 밤에 정산을 해야 해요",
+ "author": "자비스톤 운영진",
+ "type": "T3",
+ "parts": {
+  "p25": {
+   "ask": "통장 거래내역에서 한 신청서의 대금이 두 번 이상으로 나뉘어 입금된 경우를 모두 찾아, 각 신청서 번호와 그 신청서로 들어온 입금 합계(원)를 답하라(입금을 신청서에 붙이는 방법·취소된 신청서·돌려준 입금은 정산규칙 1절을 따른다).",
+   "difficulty": "초급",
+   "answer": {
+    "split_application_ids": "set<code>",
+    "split_deposit_totals": "map<code, int>"
+   }
+  },
+  "p83": {
+   "ask": "배송대행 청구서마다 품목 외화 금액에 정산규칙대로 출금일 기준 환율을 적용해 원화로 다시 계산하고, 통장 출금액과 1원까지 일치하지 않는 청구서의 운송장 번호와 (출금액 − 재계산액) 차이(원)를 모두 답하라.",
+   "difficulty": "중급",
+   "answer": {
+    "mismatch_tracking_nos": "set<code>",
+    "mismatch_diffs_krw": "map<code, int>"
+   }
+  },
+  "p84": {
+   "ask": "닉네임 변경 로그, 환불 요청 스레드, 통장 거래내역을 대조해 같은 주문으로 환불을 두 번 받아 간 부정 수령자를 모두 찾고, 각 사람의 신청서 번호, 중복 출금액(원), 부정 중복 출금 총액을 답하라(정산규칙의 동일인 4요건을 모두 충족할 때만 인정한다).",
+   "difficulty": "고급",
+   "answer": {
+    "fraud_application_ids": "set<code>",
+    "fraud_duplicate_amounts": "map<code, int>",
+    "fraud_total_krw": "int"
+   }
+  },
+  "p85": {
+   "ask": "청구서의 실측 무게·규격(부피무게), 공지의 구간표와 (정정된) 변경 시각, 출금일 환율을 적용해 신청서마다 배송비를 다시 계산하고, 실제 낸 배송비(입금 합계 − 굿즈 대금)가 모자란 신청서의 번호와 1원 단위 미납액, 미납 총액을 답하라(초과 입금은 미납이 아니며 0으로 상계하지 않는다).",
+   "difficulty": "고급",
+   "answer": {
+    "underpaid_application_ids": "set<code>",
+    "underpaid_amounts_krw": "map<code, int>",
+    "underpaid_total_krw": "int"
+   }
+  }
+ }
+}

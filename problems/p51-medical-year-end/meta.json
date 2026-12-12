@@ -1,0 +1,17 @@
+{
+ "id": "p51",
+ "slug": "medical-year-end",
+ "title": "아이 병원비, 연말정산에 얼마나 넣을 수 있죠?",
+ "author": "조명근",
+ "type": "T4",
+ "parts": {
+  "p51": {
+   "ask": "본인과 아이의 의료비 공제 대상액",
+   "difficulty": "왕초보",
+   "answer": {
+    "self": "int",
+    "child": "int"
+   }
+  }
+ }
+}

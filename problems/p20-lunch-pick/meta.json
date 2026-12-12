@@ -1,0 +1,16 @@
+{
+ "id": "p20",
+ "slug": "lunch-pick",
+ "title": "교대역 팀 점심, 다섯 곳만 골라 주세요",
+ "author": "조명근",
+ "type": "T5",
+ "parts": {
+  "p20": {
+   "ask": "오늘 조건을 모두 만족하는 서로 다른 식당 다섯 곳",
+   "difficulty": "왕초보",
+   "answer": {
+    "picks": "set<name>"
+   }
+  }
+ }
+}

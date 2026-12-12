@@ -1,0 +1,33 @@
+{
+ "id": "p14",
+ "slug": "supplement-papers",
+ "title": "원료사 임상 논문 32편, 상세페이지 근거 검토",
+ "author": "자비스톤 운영진",
+ "type": "T4",
+ "parts": {
+  "p14": {
+   "ask": "판정기준(기준일·정정·철회·개정 공지·시험성적서·체중당 용량·공동 주 지표 유의수준 반영)을 모두 만족하는 근거 논문과 주 지표의 군간 p값이 실린 표",
+   "difficulty": "초급",
+   "time_limit_sec": 600,
+   "answer": {
+    "evidence": "records{paper_id: code, source: code}"
+   }
+  },
+  "p59": {
+   "ask": "상세페이지 문구초안 50행(취소선 행 제외) 중 출처 짝이 틀린 행 번호 — 정오표·철회·반올림 시점·변화량(섭취 전후·위약 대비)·다른 이름·위약 대비 문구의 군간 p·서지 인용·섭취 기간 반영",
+   "difficulty": "중급",
+   "time_limit_sec": 600,
+   "answer": {
+    "wrong_rows": "set<int>"
+   }
+  },
+  "p60": {
+   "ask": "논문 32편별 무작위배정 인원·완료자 수·시험군 이상반응 건수 — 정오표 반영, 준비 기간(인원·이상반응) 제외, 흐름도 인원, 실제로 먹은 군 기준",
+   "difficulty": "초급",
+   "time_limit_sec": 600,
+   "answer": {
+    "counts": "map<code, {randomized: int, completed: int, ae_treatment: int}>"
+   }
+  }
+ }
+}

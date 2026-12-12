@@ -1,0 +1,15 @@
+{
+  "name": "vibe-pm-dashboard",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "15.1.0",
+    "react": "19.0.0",
+    "pg": "8.13.0",
+    "@supabase/supabase-js": "2.47.0"
+  }
+}

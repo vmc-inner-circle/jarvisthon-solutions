@@ -1,0 +1,17 @@
+{
+ "id": "p32",
+ "slug": "vendor-portal-reconcile",
+ "title": "세 포털과 사내 장부, 납품 내역이 서로 다르대요",
+ "author": "조순형",
+ "type": "T5",
+ "parts": {
+  "p32": {
+   "ask": "거래처 포털 3곳의 청구를 사내 기록과 대사해 이의를 접수·확정·보고하고 완료코드를 낸다",
+   "difficulty": "초급",
+   "answer": {
+    "완료코드": "text",
+    "세션ID": "text"
+   }
+  }
+ }
+}

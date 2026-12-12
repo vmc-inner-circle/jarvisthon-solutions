@@ -1,0 +1,26 @@
+{
+ "id": "p30",
+ "slug": "supplier-docs-intake",
+ "title": "사장님, 보내주신 자료가 좀 다른데요?",
+ "author": "조순형",
+ "type": "T1",
+ "parts": {
+  "p30": {
+   "ask": "협력업체 3분기 제출 서류를 분류·대조하고 요청 메일 초안과 정리 폴더 경로를 낸다",
+   "difficulty": "왕초보",
+   "answer": {
+    "분류": "map<code, text>",
+    "분류건수": "map<text, int>",
+    "설명불일치": "set<code>",
+    "미제출코드": "set<code>",
+    "미제출건수": "int",
+    "해당없음건수": "int",
+    "미제출자료": "set<code>",
+    "제출근거": "set<code>",
+    "정리파일수": "int",
+    "정리경로목록": "set<code>",
+    "요청메일": "records{업체ID: code, 수신주소: text, 대상기간: code, 요청자료: set<code>, 본문: text}"
+   }
+  }
+ }
+}

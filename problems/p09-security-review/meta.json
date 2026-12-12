@@ -1,0 +1,16 @@
+{
+ "id": "p09",
+ "slug": "security-review",
+ "title": "본부장님의 바이브코딩 대시보드, 보안 점검",
+ "author": "조명근",
+ "type": "T2",
+ "parts": {
+  "p09": {
+   "ask": "보안 문제가 있는 파일과 유형",
+   "difficulty": "왕초보",
+   "answer": {
+    "findings": "records{file: path, type: code}"
+   }
+  }
+ }
+}

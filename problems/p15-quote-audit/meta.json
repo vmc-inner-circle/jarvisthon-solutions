@@ -1,0 +1,31 @@
+{
+ "id": "p15",
+ "slug": "quote-audit",
+ "title": "지난달 견적서 60장 검수",
+ "author": "자비스톤 운영진",
+ "type": "T2",
+ "parts": {
+  "p15": {
+   "ask": "금액이 틀리게 발행된 견적서의 견적번호",
+   "difficulty": "중급",
+   "time_limit_sec": 190,
+   "answer": {
+    "wrong": "set<code>"
+   }
+  },
+  "p66": {
+   "ask": "견적서 60건 전부의 올바른 합계금액(견적번호 → 원)",
+   "difficulty": "초급",
+   "answer": {
+    "totals": "map<code, int>"
+   }
+  },
+  "p67": {
+   "ask": "고객이 요청한 납기를 규정상 맞출 수 없는 견적서의 견적번호",
+   "difficulty": "초급",
+   "answer": {
+    "late": "set<code>"
+   }
+  }
+ }
+}

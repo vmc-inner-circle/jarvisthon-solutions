@@ -1,0 +1,16 @@
+{
+ "id": "p12",
+ "slug": "pg-settlement",
+ "title": "PG 세 곳 정산",
+ "author": "조명근",
+ "type": "T1",
+ "parts": {
+  "p12": {
+   "ask": "가나페이·다라PG·마바결제 12월 지급일별 정산 지급액",
+   "difficulty": "왕초보",
+   "answer": {
+    "a": "map<text, map<code, int>>"
+   }
+  }
+ }
+}

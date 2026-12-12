@@ -1,0 +1,41 @@
+{
+ "id": "p28",
+ "slug": "april-expense-dedup",
+ "title": "4월 경비, 법인카드와 개인경비가 겹친 줄이 있대요",
+ "author": "자비스톤 운영진",
+ "type": "T2",
+ "parts": {
+  "p28": {
+   "ask": "개인경비 신청 건 가운데 영수증의 승인번호가 카드사에서 전체취소된 것(재승인 건은 제외)을 골라 신청ID 목록과 청구액 합계를 답하세요.",
+   "difficulty": "초급",
+   "answer": {
+    "canceled_claim_ids": "set<code>",
+    "canceled_claim_total": "int"
+   }
+  },
+  "p93": {
+   "ask": "사내 경비규정의 동일 거래 기준을 적용해, 법인카드로 이미 결제됐는데 개인경비로 다시 청구된 건을 직원별로 묶어 직원별 중복 금액(부분취소 반영 후 법카 실결제액과 청구액 중 작은 값)과 전체 합계를 답하세요.",
+   "difficulty": "중급",
+   "answer": {
+    "duplicate_by_employee": "map<name, int>",
+    "duplicate_total": "int"
+   }
+  },
+  "p94": {
+   "ask": "출장비 신청 건 중 영수증 합계와 신청액이 맞고 출장 기간 안의 영수증인데도 숙박일 기준 효력 한도를 넘은 건의 신청ID와 건별 한도 초과액, 초과액 합계를 답하세요.",
+   "difficulty": "중급",
+   "answer": {
+    "over_limit_items": "map<code, int>",
+    "over_limit_total": "int"
+   }
+  },
+  "p95": {
+   "ask": "프로젝트 코드가 빈 경비 17건을 진행기간표·회의록 참석자와 대조해 배분할 때, P-ORCHID로 배분되는 신청ID 목록과 금액 합계를 답하세요.",
+   "difficulty": "고급",
+   "answer": {
+    "orchid_claim_ids": "set<code>",
+    "orchid_total": "int"
+   }
+  }
+ }
+}

@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="960" height="60" viewBox="0 0 960 60" data-asset="dot-fade">
+<defs>
+</defs>
+<g fill="#FFB020" fill-opacity="1.0">
+<circle cx="10" cy="10" r="5" />
+<circle cx="10" cy="30" r="5" />
+<circle cx="10" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.98">
+<circle cx="30" cy="10" r="5" />
+<circle cx="30" cy="30" r="5" />
+<circle cx="30" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.96">
+<circle cx="50" cy="10" r="5" />
+<circle cx="50" cy="30" r="5" />
+<circle cx="50" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.95">
+<circle cx="70" cy="10" r="5" />
+<circle cx="70" cy="30" r="5" />
+<circle cx="70" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.93">
+<circle cx="90" cy="10" r="5" />
+<circle cx="90" cy="30" r="5" />
+<circle cx="90" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.91">
+<circle cx="110" cy="10" r="5" />
+<circle cx="110" cy="30" r="5" />
+<circle cx="110" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.89">
+<circle cx="130" cy="10" r="5" />
+<circle cx="130" cy="30" r="5" />
+<circle cx="130" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.88">
+<circle cx="150" cy="10" r="5" />
+<circle cx="150" cy="30" r="5" />
+<circle cx="150" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.86">
+<circle cx="170" cy="10" r="5" />
+<circle cx="170" cy="30" r="5" />
+<circle cx="170" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.84">
+<circle cx="190" cy="10" r="5" />
+<circle cx="190" cy="30" r="5" />
+<circle cx="190" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.82">
+<circle cx="210" cy="10" r="5" />
+<circle cx="210" cy="30" r="5" />
+<circle cx="210" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.81">
+<circle cx="230" cy="10" r="5" />
+<circle cx="230" cy="30" r="5" />
+<circle cx="230" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.79">
+<circle cx="250" cy="10" r="5" />
+<circle cx="250" cy="30" r="5" />
+<circle cx="250" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.77">
+<circle cx="270" cy="10" r="5" />
+<circle cx="270" cy="30" r="5" />
+<circle cx="270" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.75">
+<circle cx="290" cy="10" r="5" />
+<circle cx="290" cy="30" r="5" />
+<circle cx="290" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.73">
+<circle cx="310" cy="10" r="5" />
+<circle cx="310" cy="30" r="5" />
+<circle cx="310" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.72">
+<circle cx="330" cy="10" r="5" />
+<circle cx="330" cy="30" r="5" />
+<circle cx="330" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.7">
+<circle cx="350" cy="10" r="5" />
+<circle cx="350" cy="30" r="5" />
+<circle cx="350" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.68">
+<circle cx="370" cy="10" r="5" />
+<circle cx="370" cy="30" r="5" />
+<circle cx="370" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.66">
+<circle cx="390" cy="10" r="5" />
+<circle cx="390" cy="30" r="5" />
+<circle cx="390" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.65">
+<circle cx="410" cy="10" r="5" />
+<circle cx="410" cy="30" r="5" />
+<circle cx="410" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.63">
+<circle cx="430" cy="10" r="5" />
+<circle cx="430" cy="30" r="5" />
+<circle cx="430" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.61">
+<circle cx="450" cy="10" r="5" />
+<circle cx="450" cy="30" r="5" />
+<circle cx="450" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.59">
+<circle cx="470" cy="10" r="5" />
+<circle cx="470" cy="30" r="5" />
+<circle cx="470" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.57">
+<circle cx="490" cy="10" r="5" />
+<circle cx="490" cy="30" r="5" />
+<circle cx="490" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.56">
+<circle cx="510" cy="10" r="5" />
+<circle cx="510" cy="30" r="5" />
+<circle cx="510" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.54">
+<circle cx="530" cy="10" r="5" />
+<circle cx="530" cy="30" r="5" />
+<circle cx="530" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.52">
+<circle cx="550" cy="10" r="5" />
+<circle cx="550" cy="30" r="5" />
+<circle cx="550" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.5">
+<circle cx="570" cy="10" r="5" />
+<circle cx="570" cy="30" r="5" />
+<circle cx="570" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.49">
+<circle cx="590" cy="10" r="5" />
+<circle cx="590" cy="30" r="5" />
+<circle cx="590" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.47">
+<circle cx="610" cy="10" r="5" />
+<circle cx="610" cy="30" r="5" />
+<circle cx="610" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.45">
+<circle cx="630" cy="10" r="5" />
+<circle cx="630" cy="30" r="5" />
+<circle cx="630" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.43">
+<circle cx="650" cy="10" r="5" />
+<circle cx="650" cy="30" r="5" />
+<circle cx="650" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.42">
+<circle cx="670" cy="10" r="5" />
+<circle cx="670" cy="30" r="5" />
+<circle cx="670" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.4">
+<circle cx="690" cy="10" r="5" />
+<circle cx="690" cy="30" r="5" />
+<circle cx="690" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.38">
+<circle cx="710" cy="10" r="5" />
+<circle cx="710" cy="30" r="5" />
+<circle cx="710" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.36">
+<circle cx="730" cy="10" r="5" />
+<circle cx="730" cy="30" r="5" />
+<circle cx="730" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.34">
+<circle cx="750" cy="10" r="5" />
+<circle cx="750" cy="30" r="5" />
+<circle cx="750" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.33">
+<circle cx="770" cy="10" r="5" />
+<circle cx="770" cy="30" r="5" />
+<circle cx="770" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.31">
+<circle cx="790" cy="10" r="5" />
+<circle cx="790" cy="30" r="5" />
+<circle cx="790" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.29">
+<circle cx="810" cy="10" r="5" />
+<circle cx="810" cy="30" r="5" />
+<circle cx="810" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.27">
+<circle cx="830" cy="10" r="5" />
+<circle cx="830" cy="30" r="5" />
+<circle cx="830" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.26">
+<circle cx="850" cy="10" r="5" />
+<circle cx="850" cy="30" r="5" />
+<circle cx="850" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.24">
+<circle cx="870" cy="10" r="5" />
+<circle cx="870" cy="30" r="5" />
+<circle cx="870" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.22">
+<circle cx="890" cy="10" r="5" />
+<circle cx="890" cy="30" r="5" />
+<circle cx="890" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.2">
+<circle cx="910" cy="10" r="5" />
+<circle cx="910" cy="30" r="5" />
+<circle cx="910" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.19">
+<circle cx="930" cy="10" r="5" />
+<circle cx="930" cy="30" r="5" />
+<circle cx="930" cy="50" r="5" />
+</g>
+<g fill="#FFB020" fill-opacity="0.17">
+<circle cx="950" cy="10" r="5" />
+<circle cx="950" cy="30" r="5" />
+<circle cx="950" cy="50" r="5" />
+</g>
+</svg>

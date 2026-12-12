@@ -1,0 +1,16 @@
+{
+  "id": "p101",
+  "slug": "citypop-jingle",
+  "title": "1980년 여름, 도쿄에서 온 90초",
+  "author": "조명근",
+  "type": "T6",
+  "parts": {
+    "p101": {
+      "difficulty": "초급",
+      "ask": "브리프와 참고곡의 결을 살려 90초 시티팝 로고송 MIDI를 만들어 JSON으로 내세요.",
+      "answer": {
+        "midi": "text"
+      }
+    }
+  }
+}

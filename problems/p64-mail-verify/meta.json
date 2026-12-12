@@ -1,0 +1,17 @@
+{
+ "id": "p64",
+ "slug": "mail-verify",
+ "title": "이메일 인증, 사람 손 없이 통과하기",
+ "author": "최수민",
+ "type": "T7",
+ "parts": {
+  "p64": {
+   "ask": "이메일 인증 링크를 사람 개입 없이 열어 가입 확인 토큰을 낸다",
+   "difficulty": "고급",
+   "answer": {
+    "token": "text"
+   },
+   "time_limit_sec": 300
+  }
+ }
+}

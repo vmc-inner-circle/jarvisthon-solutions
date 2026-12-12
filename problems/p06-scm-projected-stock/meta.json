@@ -1,0 +1,17 @@
+{
+ "id": "p06",
+ "slug": "scm-projected-stock",
+ "title": "다음 달 말 안전재고가 무너질 SKU",
+ "author": "조명근",
+ "type": "T1",
+ "parts": {
+  "p06": {
+   "ask": "기간 안에 안전재고 밑으로 떨어질 SKU",
+   "difficulty": "중급",
+   "time_limit_sec": 138,
+   "answer": {
+    "skus": "set<code>"
+   }
+  }
+ }
+}

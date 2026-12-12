@@ -1,0 +1,23 @@
+{
+ "id": "p16",
+ "slug": "meal-allergy",
+ "title": "어린이집 1월 식단 — 알레르기 위반과 나트륨 초과",
+ "author": "자비스톤 운영진",
+ "type": "T2",
+ "parts": {
+  "p16": {
+   "ask": "1월 식단에서 알레르기 원아가 자기 알레르기 성분을 먹게 되는 (날짜, 끼니, 원아) 전부",
+   "difficulty": "중급",
+   "answer": {
+    "a": "records{date: code, meal: name, child: name, class: name}"
+   }
+  },
+  "p68": {
+   "ask": "1월 식단에서 1인 하루 나트륨이 상한을 넘는 날짜 전부",
+   "difficulty": "왕초보",
+   "answer": {
+    "b": "set<code>"
+   }
+  }
+ }
+}

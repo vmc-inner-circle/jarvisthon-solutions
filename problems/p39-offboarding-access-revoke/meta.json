@@ -1,0 +1,22 @@
+{
+ "id": "p39",
+ "slug": "offboarding-access-revoke",
+ "title": "퇴사자 계정과 접근권한이 시스템에 남아 있어요",
+ "author": "조순형",
+ "type": "T2",
+ "parts": {
+  "p39": {
+   "ask": "퇴사자·휴직자 계정 중 회수·잠금·확인이 필요한 계정과 재배정할 거래처",
+   "difficulty": "왕초보",
+   "answer": {
+    "즉시회수계정": "set<code>",
+    "잠금계정": "set<code>",
+    "퇴사후접속계정": "set<code>",
+    "책임자변경필요계정": "set<code>",
+    "소유자불명계정": "set<code>",
+    "재배정필요거래처": "set<code>",
+    "즉시회수건수": "int"
+   }
+  }
+ }
+}

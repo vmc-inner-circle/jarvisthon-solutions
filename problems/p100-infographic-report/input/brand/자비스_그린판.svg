@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 자비스 그린판 - 앰버↔그린 교체 버전 -->
+  <rect x="0" y="0" width="200" height="200" fill="#0E0E12"/>
+  <circle cx="100" cy="80" r="50" fill="#16161B"/>
+  <!-- 눈 (그린) -->
+  <circle cx="85" cy="75" r="8" fill="#2BE07A"/>
+  <circle cx="115" cy="75" r="8" fill="#2BE07A"/>
+  <!-- 입 -->
+  <circle cx="85" cy="95" r="4" fill="#FFB020"/>
+  <circle cx="100" cy="95" r="4" fill="#FFB020"/>
+  <circle cx="115" cy="95" r="4" fill="#FFB020"/>
+  <!-- 몸 -->
+  <rect x="70" y="130" width="60" height="60" rx="12" fill="#16161B" stroke="#23232A" stroke-width="3"/>
+  <circle cx="60" cy="145" r="8" fill="#2BE07A"/>
+  <circle cx="140" cy="145" r="8" fill="#2BE07A"/>
+  <circle cx="85" cy="155" r="5" fill="#FFB020"/>
+  <circle cx="100" cy="160" r="5" fill="#FFB020"/>
+  <circle cx="115" cy="155" r="5" fill="#FFB020"/>
+  <rect x="45" y="135" width="20" height="50" rx="8" fill="#16161B"/>
+  <rect x="135" y="135" width="20" height="50" rx="8" fill="#16161B"/>
+</svg>

@@ -1,0 +1,16 @@
+{
+ "id": "p52",
+ "slug": "mt-dutch-pay",
+ "title": "동호회 MT, 누가 얼마 보내면 되죠?",
+ "author": "조명근",
+ "type": "T4",
+ "parts": {
+  "p52": {
+   "ask": "총무에게 각자 보낼 금액",
+   "difficulty": "왕초보",
+   "answer": {
+    "transfers": "map<name, int>"
+   }
+  }
+ }
+}

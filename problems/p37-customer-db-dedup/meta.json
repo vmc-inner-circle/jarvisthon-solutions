@@ -1,0 +1,18 @@
+{
+ "id": "p37",
+ "slug": "customer-db-dedup",
+ "title": "거래처 고객 DB 중복 정리",
+ "author": "조순형",
+ "type": "T1",
+ "parts": {
+  "p37": {
+   "ask": "고객 DB 중복을 정리한 뒤 거래처 수와 삭제할 행",
+   "difficulty": "왕초보",
+   "answer": {
+    "최종거래처수": "int",
+    "삭제대상행ID": "set<code>",
+    "삭제건수": "int"
+   }
+  }
+ }
+}

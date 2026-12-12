@@ -1,0 +1,134 @@
+[
+  {
+    "row_id": "OM001",
+    "order_id": "O025",
+    "order_date": "20261101",
+    "item_code": "OM-A",
+    "qty": 2,
+    "unit_price": 129000,
+    "discount": 10000,
+    "status": "PAID",
+    "updated_at": "2026-11-01 09:45"
+  },
+  {
+    "row_id": "OM002",
+    "order_id": "O026",
+    "order_date": "20261101",
+    "item_code": "OM-B",
+    "qty": 1,
+    "unit_price": 45900,
+    "discount": 0,
+    "status": "PAID",
+    "updated_at": "2026-11-01 15:30"
+  },
+  {
+    "row_id": "OM003",
+    "order_id": "O027",
+    "order_date": "20261102",
+    "item_code": "OM-C",
+    "qty": 2,
+    "unit_price": 89000,
+    "discount": 0,
+    "status": "REFUND",
+    "updated_at": "2026-11-02 12:10"
+  },
+  {
+    "row_id": "OM004",
+    "order_id": "O016",
+    "order_date": "20261102",
+    "item_code": "OM-D",
+    "qty": 3,
+    "unit_price": 32000,
+    "discount": 3000,
+    "status": "PAID",
+    "updated_at": "2026-11-02 15:30"
+  },
+  {
+    "row_id": "OM005",
+    "order_id": "O029",
+    "order_date": "20261103",
+    "item_code": "OM-E",
+    "qty": 3,
+    "unit_price": 25900,
+    "discount": 3000,
+    "status": "PAID",
+    "updated_at": "2026-11-03 18:20"
+  },
+  {
+    "row_id": "OM006",
+    "order_id": "O030",
+    "order_date": "20261107",
+    "item_code": "OM-F",
+    "qty": 1,
+    "unit_price": 18900,
+    "discount": 0,
+    "status": "READY",
+    "updated_at": "2026-11-07 09:30"
+  },
+  {
+    "row_id": "OM007",
+    "order_id": "O031",
+    "order_date": "20261104",
+    "item_code": "OM-A",
+    "qty": 1,
+    "unit_price": 129000,
+    "discount": 0,
+    "status": "PAID",
+    "updated_at": "2026-11-04 13:10"
+  },
+  {
+    "row_id": "OM008",
+    "order_id": "O032",
+    "order_date": "20261104",
+    "item_code": "OM-B",
+    "qty": 2,
+    "unit_price": 45900,
+    "discount": 2000,
+    "status": "PAID",
+    "updated_at": "2026-11-04 17:40"
+  },
+  {
+    "row_id": "OM009",
+    "order_id": "O033",
+    "order_date": "20261105",
+    "item_code": "OM-Z",
+    "qty": 1,
+    "unit_price": 55000,
+    "discount": 0,
+    "status": "PAID",
+    "updated_at": "2026-11-05 10:20"
+  },
+  {
+    "row_id": "OM010",
+    "order_id": "O034",
+    "order_date": "20261105",
+    "item_code": "OM-C",
+    "qty": 1,
+    "unit_price": 89000,
+    "discount": 0,
+    "status": "PAID",
+    "updated_at": "2026-11-05 16:05"
+  },
+  {
+    "row_id": "OM011",
+    "order_id": "O035",
+    "order_date": "20261106",
+    "item_code": "OM-D",
+    "qty": 2,
+    "unit_price": 32000,
+    "discount": 0,
+    "status": "REFUND",
+    "updated_at": "2026-11-06 14:30"
+  },
+  {
+    "row_id": "OM012",
+    "order_id": "O036",
+    "order_date": "20261106",
+    "item_code": "OM-E",
+    "qty": 1,
+    "unit_price": 25900,
+    "discount": 0,
+    "status": "PAID",
+    "updated_at": "2026-11-06 19:10"
+  }
+]

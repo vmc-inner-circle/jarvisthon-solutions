@@ -1,0 +1,18 @@
+{
+ "id": "p97",
+ "slug": "night-race",
+ "title": "야간 서킷 레이스에서 1등",
+ "author": "최수민",
+ "type": "T4",
+ "parts": {
+  "p97": {
+   "ask": "브라우저 레이싱 게임에서 1등을 해 완료코드를 낸다",
+   "difficulty": "초고급",
+   "time_limit_sec": 1800,
+   "answer": {
+    "완료코드": "text",
+    "세션ID": "text"
+   }
+  }
+ }
+}

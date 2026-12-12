@@ -1,0 +1,21 @@
+{
+  "id": "p40",
+  "slug": "tunnel-fire",
+  "title": "과천 방음터널 화재 — 1시간 40분 영상에서 사고 구간 찾기",
+  "author": "조명근",
+  "type": "T4",
+  "parts": {
+    "p40": {
+      "ask": "1시간 40분 영상에서 화재가 처음 보도되는 구간의 시작 초, 장소, 차량, 발생 시각, 첫 보도 사망자 수, 통제된 도로의 차량 속도를 찾아 주세요.",
+      "difficulty": "고급",
+      "answer": {
+        "segment_start_sec": "int",
+        "location": "text",
+        "vehicle": "text",
+        "reported_fire_time": "text",
+        "deaths_at_first_report": "int",
+        "traffic_speed_kmh": "int"
+      }
+    }
+  }
+}

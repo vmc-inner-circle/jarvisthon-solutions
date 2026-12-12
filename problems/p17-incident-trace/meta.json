@@ -1,0 +1,25 @@
+{
+ "id": "p17",
+ "slug": "incident-trace",
+ "title": "어제 울린 장애 알림, 진짜 원인은 어디서 시작됐나",
+ "author": "자비스톤 운영진",
+ "type": "T3",
+ "parts": {
+  "p17": {
+   "ask": "보고서 대상 알림별 원인 서비스(알림 ID → 서비스 이름)",
+   "difficulty": "중급",
+   "time_limit_sec": 125,
+   "answer": {
+    "a": "map<code, code>"
+   }
+  },
+  "p69": {
+   "ask": "보고서 대상 알림별 원인 시작 시각(알림 ID → KST 'YYYY-MM-DD HH:MM:SS')",
+   "difficulty": "고급",
+   "time_limit_sec": 125,
+   "answer": {
+    "b": "map<code, text>"
+   }
+  }
+ }
+}

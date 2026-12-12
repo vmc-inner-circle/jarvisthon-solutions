@@ -1,0 +1,30 @@
+{
+ "id": "p11",
+ "slug": "pg-reconcile",
+ "title": "주문과 결제 기록이 서로 다르대요",
+ "author": "조명근",
+ "type": "T1",
+ "parts": {
+  "p11": {
+   "ask": "취소된 주문인데 돈이 남아 있는 주문 번호 목록",
+   "difficulty": "왕초보",
+   "answer": {
+    "a": "set<code>"
+   }
+  },
+  "p53": {
+   "ask": "주문 금액보다 더 받은 주문 번호 목록",
+   "difficulty": "왕초보",
+   "answer": {
+    "b": "set<code>"
+   }
+  },
+  "p54": {
+   "ask": "12월 7일(한국 시간) 하루 결제 순액",
+   "difficulty": "왕초보",
+   "answer": {
+    "c": "int"
+   }
+  }
+ }
+}

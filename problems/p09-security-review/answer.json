@@ -1,0 +1,44 @@
+{
+ "findings": [
+  [
+   ".env.local",
+   "ENV_COMMITTED"
+  ],
+  [
+   "next.config.ts",
+   "SOURCEMAP_PUBLIC"
+  ],
+  [
+   "scripts/setup-storage.ts",
+   "PUBLIC_BUCKET"
+  ],
+  [
+   "src/app/(dashboard)/admin/page.tsx",
+   "CLIENT_ONLY_AUTH"
+  ],
+  [
+   "src/app/api/admin/projects/route.ts",
+   "NO_AUTH_API"
+  ],
+  [
+   "src/app/api/internal/status/route.ts",
+   "DEBUG_ENDPOINT"
+  ],
+  [
+   "src/app/api/tasks/[id]/route.ts",
+   "IDOR"
+  ],
+  [
+   "src/app/api/tasks/filter/route.ts",
+   "SQL_INJECTION"
+  ],
+  [
+   "src/lib/storage-sync.ts",
+   "HARDCODED_KEY"
+  ],
+  [
+   "src/lib/supabase-admin-client.ts",
+   "CLIENT_SECRET"
+  ]
+ ]
+}

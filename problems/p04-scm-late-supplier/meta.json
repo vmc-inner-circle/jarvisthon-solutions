@@ -1,0 +1,24 @@
+{
+ "id": "p04",
+ "slug": "scm-late-supplier",
+ "title": "납기를 가장 많이 어긴 공급사",
+ "author": "조명근",
+ "type": "T1",
+ "parts": {
+  "p04": {
+   "ask": "question_month에 납기가 돌아온 발주 중 납기를 가장 많이 어긴 공급사",
+   "difficulty": "초급",
+   "answer": {
+    "supplier": "one_of<name>"
+   }
+  },
+  "p41": {
+   "ask": "question.json의 rate_supplier 공급사의 지연율(%)",
+   "difficulty": "중급",
+   "time_limit_sec": 138,
+   "answer": {
+    "decoy_late_rate": "float±0.05"
+   }
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "id": "p02",
+ "slug": "ad-review",
+ "title": "아이들 광고 문안에 규정에 걸리는 말이 있을까요?",
+ "author": "조명근",
+ "type": "T2",
+ "parts": {
+  "p02": {
+   "ask": "광고 규정을 어긴 줄과 그 조항",
+   "difficulty": "왕초보",
+   "answer": {
+    "violations": "records{line: int, article: article}"
+   }
+  }
+ }
+}

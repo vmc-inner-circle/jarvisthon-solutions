@@ -1,0 +1,52 @@
+{
+ "canceled_claim_ids": [
+  "E-139",
+  "E-566",
+  "E-747",
+  "E-874"
+ ],
+ "canceled_claim_total": 463800,
+ "duplicate_by_employee": {
+  "하시아": 41500,
+  "우로운": 121800,
+  "천민서": 44500,
+  "류현우": 122000,
+  "최윤서": 38000
+ },
+ "duplicate_total": 367800,
+ "over_limit_items": {
+  "T-69": 15000,
+  "T-54": 14333,
+  "T-79": 4000,
+  "T-26": 32000
+ },
+ "over_limit_total": 65333,
+ "orchid_claim_ids": [
+  "E-124",
+  "E-198",
+  "E-241",
+  "E-506",
+  "E-943",
+  "E-982",
+  "E-998"
+ ],
+ "orchid_total": 348800,
+ "_grading": {
+  "ocr_traps": [
+   {
+    "trap": "ocr-thermal-stroke",
+    "line": 9,
+    "text": "카드번호 ****-****-****-5789",
+    "truth": "5789",
+    "misread": "5739",
+    "box": [
+     334,
+     326,
+     346,
+     352
+    ],
+    "file": "개인경비_영수증/R33.jpg"
+   }
+  ]
+ }
+}

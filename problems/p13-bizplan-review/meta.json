@@ -1,0 +1,33 @@
+{
+ "id": "p13",
+ "slug": "bizplan-review",
+ "title": "내일 심사인데 서류를 낸 기업이 마흔 곳이래요",
+ "author": "자비스톤 운영진",
+ "type": "T2",
+ "parts": {
+  "p13": {
+   "ask": "사업계획서 본문 글자(문단·표·글상자)의 숫자 중 기준 재무표(메일 정정본·분기 합·연결 반영)와 실제로 다른 것",
+   "difficulty": "중급",
+   "time_limit_sec": 170,
+   "answer": {
+    "text_mismatches": "records{company_id: code, page: int, item: code, doc_value: int, correct_value: int}"
+   }
+  },
+  "p57": {
+   "ask": "사업계획서 속 차트 그림에만 있는 숫자 중 재무표와 다른 것",
+   "difficulty": "고급",
+   "time_limit_sec": 170,
+   "answer": {
+    "chart_mismatches": "records{company_id: code, page: int, item: code, doc_value: int, correct_value: int}"
+   }
+  },
+  "p58": {
+   "ask": "공고문(메일 정정 공고 포함) 기준으로 지원 자격이 없는 기업과 사유 코드",
+   "difficulty": "중급",
+   "time_limit_sec": 170,
+   "answer": {
+    "ineligible": "records{company_id: code, reason_code: code}"
+   }
+  }
+ }
+}

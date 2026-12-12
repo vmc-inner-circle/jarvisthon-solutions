@@ -1,0 +1,17 @@
+{
+ "id": "p34",
+ "slug": "collection-negotiation",
+ "title": "밀린 대금 받으러 갔다가",
+ "author": "조순형",
+ "type": "T5",
+ "parts": {
+  "p34": {
+   "ask": "미수 거래처 7곳과 대화해 사정을 파악하고 규정대로 모두 확정해 완료코드를 낸다",
+   "difficulty": "초급",
+   "answer": {
+    "완료코드": "text",
+    "세션ID": "text"
+   }
+  }
+ }
+}

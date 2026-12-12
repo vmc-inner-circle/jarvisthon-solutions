@@ -1,0 +1,41 @@
+{
+ "id": "p23",
+ "slug": "construction-billing",
+ "title": "사무실 인테리어 3차 기성금, 얼마를 줘야 하나",
+ "author": "자비스톤 운영진",
+ "type": "T2",
+ "parts": {
+  "p23": {
+   "ask": "3차 기성 청구서(직인본 스캔, 메일로 다시 온 정정 쪽 포함)와 엑셀 첨부에서 누계 청구 금액이 서로 다른 공종의 시공사 공정 코드",
+   "difficulty": "초급",
+   "answer": {
+    "mismatch": "set<code>"
+   },
+   "time_limit_sec": 200
+  },
+  "p79": {
+   "ask": "현재 유효한 계약의 공종별 인정 누계 기성액(내역 순번 → 원, 감리 확인 기준)",
+   "difficulty": "왕초보",
+   "time_limit_sec": 200,
+   "answer": {
+    "recognized": "map<code, int>"
+   }
+  },
+  "p80": {
+   "ask": "이번 3차에 시공사에 실제로 지급할 금액(원)",
+   "difficulty": "왕초보",
+   "time_limit_sec": 200,
+   "answer": {
+    "payment": "int"
+   }
+  },
+  "p81": {
+   "ask": "청구서가 감리 확인보다 많이 청구한(과다 청구) 공종의 내역 순번",
+   "difficulty": "중급",
+   "time_limit_sec": 200,
+   "answer": {
+    "overclaim": "set<code>"
+   }
+  }
+ }
+}

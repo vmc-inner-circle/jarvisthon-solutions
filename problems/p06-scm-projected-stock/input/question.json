@@ -1,0 +1,7 @@
+{
+  "task": "projected_shortage",
+  "supplier_id": "SUP-012",
+  "supplier_name": "아람유통",
+  "as_of": "2026-11-30",
+  "horizon_end": "2026-12-31"
+}

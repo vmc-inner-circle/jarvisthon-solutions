@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- 도매 채널 아이콘 (박스·물류·B2B 상징) -->
+  <rect x="0" y="0" width="100" height="100" fill="#0E0E12"/>
+  <!-- 박스 2개 쌓기 -->
+  <g transform="translate(20,30)">
+    <rect x="0" y="0" width="30" height="30" rx="2" fill="#16161B" stroke="#23232A" stroke-width="2"/>
+    <rect x="5" y="5" width="20" height="3" fill="#FFB020" opacity="0.6"/>
+    <rect x="5" y="12" width="20" height="3" fill="#2BE07A" opacity="0.6"/>
+    <rect x="5" y="19" width="20" height="3" fill="#9A9AA5" opacity="0.6"/>
+  </g>
+  <g transform="translate(50,25)">
+    <rect x="0" y="0" width="30" height="35" rx="2" fill="#16161B" stroke="#23232A" stroke-width="2"/>
+    <rect x="5" y="5" width="20" height="3" fill="#FFB020" opacity="0.6"/>
+    <rect x="5" y="12" width="20" height="3" fill="#2BE07A" opacity="0.6"/>
+    <rect x="5" y="19" width="20" height="3" fill="#9A9AA5" opacity="0.6"/>
+    <rect x="5" y="26" width="20" height="3" fill="#23232A" opacity="0.6"/>
+  </g>
+  <!-- 화살표 (납품) -->
+  <path d="M65 55 L85 70" stroke="#FFB020" stroke-width="3" fill="none"/>
+  <path d="M85 70 L80 63 M85 70 L85 65" stroke="#FFB020" stroke-width="2" fill="none"/>
+  <!-- 팔레트 아래 -->
+  <rect x="15" y="75" width="70" height="5" rx="2" fill="#23232A"/>
+</svg>

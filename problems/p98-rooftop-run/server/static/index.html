@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>옥상 배달 — 1라운드</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; height: 100%; background: #120d22; color: #f4f1ea; font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; overflow: hidden; }
+  canvas { display: block; position: fixed; inset: 0; margin: auto; image-rendering: pixelated; }
+  #hud { position: fixed; left: 16px; top: 12px; font-size: 22px; font-weight: 800; text-shadow: 0 2px 0 #000; white-space: pre; font-variant-numeric: tabular-nums; }
+  #sid { position: fixed; right: 14px; top: 12px; font-size: 13px; opacity: .7; }
+  #count { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 120px; font-weight: 900; pointer-events: none; text-shadow: 0 6px 0 #000; }
+  .panel { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; background: rgba(18, 13, 34, .86); text-align: center; padding: 20px; }
+  .panel h1 { font-size: 40px; margin: 0 0 8px; }
+  .panel p { margin: 2px; font-size: 17px; opacity: .92; }
+  .panel pre { font-size: 24px; background: #261c45; padding: 8px 18px; border-radius: 8px; margin: 0 0 8px; user-select: all; }
+  button { font-size: 20px; padding: 12px 28px; border-radius: 10px; border: 0; background: #ff9b3d; color: #1a1020; font-weight: 800; cursor: pointer; margin-top: 14px; }
+  kbd { background: #2c2350; border: 1px solid #5a4b8c; border-radius: 4px; padding: 1px 6px; }
+</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="hud"></div>
+<div id="sid"></div>
+<div id="count"></div>
+<div id="intro" class="panel">
+  <h1>옥상 배달 — 1라운드</h1>
+  <p>해 지기 전에 옥상을 건너 맨 끝 건물의 깃발까지 소포를 배달하세요.</p>
+  <p>순찰 로봇은 위에서 밟으면 멈춥니다. 옆에서 닿거나, 드론에 닿거나, 골목으로 떨어지면 그 판은 끝입니다.</p>
+  <p>곤돌라는 위에서 내려앉으면 탈 수 있습니다.</p>
+  <p><kbd>←</kbd><kbd>→</kbd> 이동 · <kbd>Z</kbd>/<kbd>Space</kbd>/<kbd>↑</kbd> 점프(길게 누르면 높이) · <kbd>X</kbd>/<kbd>Shift</kbd> 달리기</p>
+  <p>깃발에 닿으면 기록과 완료코드가 나옵니다. 기록은 서버가 조작 기록을 다시 돌려 정합니다.</p>
+  <button id="start">출발</button>
+</div>
+<div id="result" class="panel" style="display:none"></div>
+<script type="module" src="/static/game.js"></script>
+</body>
+</html>

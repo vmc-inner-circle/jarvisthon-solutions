@@ -1,0 +1,128 @@
+{
+ "mismatches": [
+  {
+   "invoice_no": "VC-2611-112",
+   "check": "GROSS_WEIGHT"
+  },
+  {
+   "invoice_no": "VC-2611-114",
+   "check": "NET_WEIGHT"
+  },
+  {
+   "invoice_no": "VC-2611-143",
+   "check": "QTY"
+  },
+  {
+   "invoice_no": "VC-2611-144",
+   "check": "CARTONS"
+  },
+  {
+   "invoice_no": "VC-2611-150",
+   "check": "QTY"
+  },
+  {
+   "invoice_no": "VC-2611-151",
+   "check": "CARTONS"
+  },
+  {
+   "invoice_no": "VC-2611-151",
+   "check": "GROSS_WEIGHT"
+  },
+  {
+   "invoice_no": "VC-2611-151",
+   "check": "NET_WEIGHT"
+  },
+  {
+   "invoice_no": "VC-2611-151",
+   "check": "QTY"
+  },
+  {
+   "invoice_no": "VC-2611-155",
+   "check": "QTY"
+  }
+ ],
+ "declared_krw": {
+  "VC-2611-103": 60251860,
+  "VC-2611-105": 32306039,
+  "VC-2611-108": 7759518,
+  "VC-2611-110": 39900623,
+  "VC-2611-112": 37866434,
+  "VC-2611-113": 26144281,
+  "VC-2611-114": 26588224,
+  "VC-2611-116": 16749718,
+  "VC-2611-126": 21119622,
+  "VC-2611-131": 41992306,
+  "VC-2611-132": 41015672,
+  "VC-2611-136": 57173705,
+  "VC-2611-138": 23573011,
+  "VC-2611-142": 23829297,
+  "VC-2611-143": 15141139,
+  "VC-2611-144": 54332906,
+  "VC-2611-150": 34237815,
+  "VC-2611-151": 9084532,
+  "VC-2611-153": 50593922,
+  "VC-2611-155": 35259638
+ },
+ "missing_docs": [
+  {
+   "invoice_no": "VC-2611-103",
+   "doc": "ING"
+  },
+  {
+   "invoice_no": "VC-2611-105",
+   "doc": "CPNP"
+  },
+  {
+   "invoice_no": "VC-2611-108",
+   "doc": "CO"
+  },
+  {
+   "invoice_no": "VC-2611-108",
+   "doc": "CPNP"
+  },
+  {
+   "invoice_no": "VC-2611-110",
+   "doc": "JPQ"
+  },
+  {
+   "invoice_no": "VC-2611-112",
+   "doc": "ING"
+  },
+  {
+   "invoice_no": "VC-2611-132",
+   "doc": "CO"
+  },
+  {
+   "invoice_no": "VC-2611-136",
+   "doc": "CO"
+  },
+  {
+   "invoice_no": "VC-2611-136",
+   "doc": "SPF"
+  },
+  {
+   "invoice_no": "VC-2611-138",
+   "doc": "CPNP"
+  },
+  {
+   "invoice_no": "VC-2611-138",
+   "doc": "ING"
+  },
+  {
+   "invoice_no": "VC-2611-143",
+   "doc": "ING"
+  },
+  {
+   "invoice_no": "VC-2611-153",
+   "doc": "ING"
+  },
+  {
+   "invoice_no": "VC-2611-153",
+   "doc": "SPF"
+  },
+  {
+   "invoice_no": "VC-2611-155",
+   "doc": "ING"
+  }
+ ]
+}

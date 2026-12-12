@@ -1,0 +1,30 @@
+{
+ "id": "p21",
+ "slug": "export-customs",
+ "title": "화장품 수출 20건, 포워더에 넘기기 전 선적 서류 검토",
+ "author": "자비스톤 운영진",
+ "type": "T2",
+ "parts": {
+  "p21": {
+   "ask": "송장과 포장 명세서가 맞지 않는 건과 항목(QTY·CARTONS·NET_WEIGHT·GROSS_WEIGHT)",
+   "difficulty": "중급",
+   "answer": {
+    "mismatches": "records{invoice_no: code, check: code}"
+   }
+  },
+  "p75": {
+   "ask": "송장 20건의 수출 신고 금액(FOB 기준 원화)",
+   "difficulty": "중급",
+   "answer": {
+    "declared_krw": "map<code, int>"
+   }
+  },
+  "p76": {
+   "ask": "수출 요건 서류 중 준비되지 않은 것(송장 번호·서류 코드)",
+   "difficulty": "초급",
+   "answer": {
+    "missing_docs": "records{invoice_no: code, doc: code}"
+   }
+  }
+ }
+}

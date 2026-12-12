@@ -1,0 +1,33 @@
+{
+ "id": "p22",
+ "slug": "schoolzone-fault",
+ "title": "스쿨존 사고, 어느 판결과 가장 닮았나요?",
+ "author": "조명근",
+ "type": "T4",
+ "parts": {
+  "p22": {
+   "ask": "사례마다 사실관계가 가장 가까운 판결 번호와 결론(유죄·무죄·과실비율)을 정리해 주세요.",
+   "difficulty": "고급",
+   "time_limit_sec": 600,
+   "answer": {
+    "results": "records{case: code, judgment: code, outcome: code}"
+   }
+  },
+  "p77": {
+   "ask": "사례마다 아이가 처음 보인 때부터 충격까지 걸린 시간(초)을 판결문에 적힌 그대로 적어 주세요.",
+   "difficulty": "중급",
+   "time_limit_sec": 600,
+   "answer": {
+    "results": "records{case: code, seconds: float}"
+   }
+  },
+  "p78": {
+   "ask": "사례마다 사고 차량의 속도(km/h)를 판결문에 적힌 그대로 적어 주세요.",
+   "difficulty": "초급",
+   "time_limit_sec": 600,
+   "answer": {
+    "results": "records{case: code, speed_kmh: float}"
+   }
+  }
+ }
+}

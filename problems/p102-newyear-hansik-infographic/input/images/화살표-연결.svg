@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="480" height="40" viewBox="0 0 480 40" data-asset="arrow-chain">
+<defs>
+</defs>
+<circle cx="16" cy="20" r="4.5" fill="#FFB020" />
+<circle cx="40" cy="20" r="4.5" fill="#FFB020" />
+<circle cx="64" cy="20" r="4.5" fill="#FFB020" />
+<circle cx="88" cy="20" r="4.5" fill="#FFB020" />
+<circle cx="112" cy="20" r="4.5" fill="#FFB020" />
+<circle cx="136" cy="20" r="4.5" fill="#FFB020" />
+<circle cx="160" cy="20" r="4.5" fill="#FFB020" />
+<circle cx="184" cy="20" r="4.5" fill="#FFB020" />
+<circle cx="208" cy="20" r="4.5" fill="#FFB020" />
+<circle cx="232" cy="20" r="4.5" fill="#FFB020" />
+<circle cx="256" cy="20" r="4.5" fill="#FFB020" />
+<circle cx="280" cy="20" r="4.5" fill="#FFB020" />
+<circle cx="304" cy="20" r="4.5" fill="#FFB020" />
+<circle cx="328" cy="20" r="4.5" fill="#FFB020" />
+<circle cx="352" cy="20" r="4.5" fill="#FFB020" />
+<circle cx="376" cy="20" r="4.5" fill="#FFB020" />
+<circle cx="400" cy="20" r="4.5" fill="#FFB020" />
+<circle cx="424" cy="20" r="4.5" fill="#FFB020" />
+<path d="M 448 6 L 470 20 L 448 34 Z" fill="#FFB020" />
+</svg>

@@ -1,0 +1,31 @@
+{
+ "id": "p50",
+ "slug": "speedman-receipts",
+ "title": "퀵 기사 스피드맨의 1년치 경비 사진 500장",
+ "author": "조명근",
+ "type": "T4",
+ "parts": {
+  "p50": {
+   "ask": "그해 경비 7종류별 합계",
+   "difficulty": "왕초보",
+   "answer": {
+    "fuel": "int",
+    "repair": "int",
+    "gear": "int",
+    "parking": "int",
+    "telecom": "int",
+    "lease": "int",
+    "insurance": "int"
+   },
+   "time_limit_sec": 300
+  },
+  "p96": {
+   "ask": "앨범 전체에서 금액을 끝내 읽을 수 없는 사진",
+   "difficulty": "왕초보",
+   "answer": {
+    "unreadable": "set<path>"
+   },
+   "time_limit_sec": 300
+  }
+ }
+}

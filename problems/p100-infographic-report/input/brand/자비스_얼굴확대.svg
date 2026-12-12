@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 자비스 얼굴 확대 - 본체 svg 확대 버전 -->
+  <rect x="0" y="0" width="200" height="200" fill="#0E0E12"/>
+  <circle cx="100" cy="85" r="70" fill="#16161B"/>
+  <circle cx="80" cy="75" r="12" fill="#FFB020"/>
+  <circle cx="120" cy="75" r="12" fill="#FFB020"/>
+  <circle cx="80" cy="105" r="6" fill="#2BE07A"/>
+  <circle cx="100" cy="105" r="6" fill="#2BE07A"/>
+  <circle cx="120" cy="105" r="6" fill="#2BE07A"/>
+  <!-- 외곽 도트 -->
+  <circle cx="50" cy="85" r="6" fill="#FFB020"/>
+  <circle cx="150" cy="85" r="6" fill="#FFB020"/>
+  <circle cx="100" cy="40" r="6" fill="#FFB020"/>
+  <circle cx="100" cy="130" r="6" fill="#FFB020"/>
+</svg>

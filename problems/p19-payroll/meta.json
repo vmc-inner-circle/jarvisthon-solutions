@@ -1,0 +1,41 @@
+{
+ "id": "p19",
+ "slug": "payroll",
+ "title": "급여 담당자가 휴가인데 12월 급여를 마감해야 해요",
+ "author": "자비스톤 운영진",
+ "type": "T1",
+ "parts": {
+  "p19": {
+   "ask": "직원별 12월 출근한 날 수(사번 → 일수)",
+   "difficulty": "초급",
+   "time_limit_sec": 600,
+   "answer": {
+    "a": "map<code, int>"
+   }
+  },
+  "p72": {
+   "ask": "결재 없는 연장근무가 있는 (사번, 근무일) 목록",
+   "difficulty": "초급",
+   "time_limit_sec": 600,
+   "answer": {
+    "b": "records{emp: code, date: code}"
+   }
+  },
+  "p73": {
+   "ask": "직원별 12월 인정 연장·야간·휴일 시간(분)",
+   "difficulty": "중급",
+   "time_limit_sec": 600,
+   "answer": {
+    "c": "records{emp: code, overtime_min: int, night_min: int, holiday_min: int}"
+   }
+  },
+  "p74": {
+   "ask": "직원별 12월 실지급액(사번 → 원)",
+   "difficulty": "중급",
+   "time_limit_sec": 600,
+   "answer": {
+    "d": "map<code, int>"
+   }
+  }
+ }
+}

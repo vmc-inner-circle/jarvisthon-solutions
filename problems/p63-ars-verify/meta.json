@@ -1,0 +1,17 @@
+{
+ "id": "p63",
+ "slug": "ars-verify",
+ "title": "전화 인증, 사람 손 없이 통과하기",
+ "author": "최수민",
+ "type": "T7",
+ "parts": {
+  "p63": {
+   "ask": "휴대폰으로 걸려 오는 ARS 인증 전화를 사람 개입 없이 받아 가입 확인 토큰을 낸다",
+   "difficulty": "초고급",
+   "answer": {
+    "token": "text"
+   },
+   "time_limit_sec": 300
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "p24",
+ "slug": "shift-schedule",
+ "title": "요양원 1월 근무표가 아직 비어 있어요",
+ "author": "자비스톤 운영진",
+ "type": "T4",
+ "parts": {
+  "p24": {
+   "ask": "모든 근무 규칙을 지키는 1월 근무표",
+   "difficulty": "초급",
+   "answer": {
+    "schedule_a": "map<code, text>"
+   }
+  },
+  "p82": {
+   "ask": "모든 근무 규칙을 지키면서 불만 점수가 기준 이하인 1월 근무표",
+   "difficulty": "중급",
+   "answer": {
+    "schedule_b": "map<code, text>"
+   }
+  }
+ }
+}

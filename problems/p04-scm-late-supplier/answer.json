@@ -1,0 +1,12 @@
+{
+ "supplier_id": "SUP-002",
+ "supplier": "슬기코리아",
+ "late_rate": 35.4,
+ "decoy_late_rate": 8.2,
+ "_grading": {
+  "runner_up": "새솔글로벌",
+  "runner_up_rate": 23.1,
+  "decoy_id": "SUP-028",
+  "decoy": "슬기글로벌"
+ }
+}

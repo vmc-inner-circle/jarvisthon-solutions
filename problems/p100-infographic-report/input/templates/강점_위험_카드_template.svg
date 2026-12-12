@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 90" width="280" height="90">
+  <!-- 강점·위험 카드 template -->
+  <!-- 참가자 사용법: 번호·제목·내용을 seed 데이터로 채움. 강점은 amber 포인트, 위험은 red 포인트 -->
+  <rect x="0" y="0" width="280" height="90" rx="8" fill="#16161B" stroke="#23232A" stroke-width="2"/>
+
+  <!-- 번호 배경 -->
+  <rect x="0" y="0" width="40" height="90" fill="#FFB020"/>
+  <!-- red 버전이면 아래 주석 해제, 위 주석 처리
+  <rect x="0" y="0" width="40" height="90" fill="#E05050"/>
+  -->
+
+  <!-- 번호 (참가자가 seed 데이터로 채움) -->
+  <text x="20" y="50" font-family="Geist Mono, monospace" font-size="28" font-weight="700" fill="#0E0E12" text-anchor="middle">01</text>
+
+  <!-- 제목 (참가자가 seed 데이터로 채움) -->
+  <text x="50" y="35" font-family="Geist, sans-serif" font-size="16" font-weight="700" fill="#EDEDED">제목</text>
+
+  <!-- 내용 (참가자가 seed 데이터로 채움) -->
+  <text x="50" y="60" font-family="Geist, sans-serif" font-size="13" fill="#9A9AA5">내용 한 줄</text>
+
+  <!-- 아이콘 placeholder (참가자가 asset 사용) -->
+  <text x="240" y="55" font-family="Geist, sans-serif" font-size="20" fill="#2BE07A" text-anchor="end">▲</text>
+</svg>

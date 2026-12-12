@@ -1,0 +1,33 @@
+{
+ "id": "p18",
+ "slug": "month-close",
+ "title": "카페 12월 결산 — 세무사님께 넘기기 전에 매출 맞추기",
+ "author": "자비스톤 운영진",
+ "type": "T1",
+ "parts": {
+  "p18": {
+   "ask": "매장·카드사별 12월 카드 매출(메일 [1] 기준 — 단말기번호를 매장으로, 실제 이전일·별빛 매출내역서(UTC))",
+   "difficulty": "중급",
+   "time_limit_sec": 600,
+   "answer": {
+    "card_sales": "records{store: branch, card: name, amount: int}"
+   }
+  },
+  "p70": {
+   "ask": "부가세 과세 매출 공급가액 — 세금계산서·신용카드·현금영수증·배달앱 네 칸(메일 [2] 기준 — 선불충전·부분환불·정정 공지 포함)",
+   "difficulty": "중급",
+   "time_limit_sec": 300,
+   "answer": {
+    "vat_supply": "map<name, int>"
+   }
+  },
+  "p71": {
+   "ask": "12월 통장 두 개의 입금 중 매출 자료로 설명되지 않는 입금의 날짜·금액 목록(메일 [3] 기준)",
+   "difficulty": "고급",
+   "time_limit_sec": 300,
+   "answer": {
+    "unmatched_deposits": "records{date: code, amount: int}"
+   }
+  }
+ }
+}

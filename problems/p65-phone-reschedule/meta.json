@@ -1,0 +1,17 @@
+{
+ "id": "p65",
+ "slug": "phone-reschedule",
+ "title": "전화 상담으로 예약 바꾸기",
+ "author": "최수민",
+ "type": "T7",
+ "parts": {
+  "p65": {
+   "ask": "상담 전화를 직접 걸어 상담원과 통화로 예약을 조건대로 바꾸고 변경번호를 낸다",
+   "difficulty": "초고급",
+   "answer": {
+    "change_no": "code"
+   },
+   "time_limit_sec": 600
+  }
+ }
+}

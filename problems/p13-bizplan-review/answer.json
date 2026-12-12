@@ -1,0 +1,326 @@
+{
+ "text_mismatches": [
+  {
+   "company_id": "C03",
+   "page": 2,
+   "item": "REV_2025",
+   "doc_value": 1516600000,
+   "correct_value": 1216600000
+  },
+  {
+   "company_id": "C04",
+   "page": 1,
+   "item": "REV_2026",
+   "doc_value": 3236000000,
+   "correct_value": 2928000000
+  },
+  {
+   "company_id": "C05",
+   "page": 2,
+   "item": "OP_2025",
+   "doc_value": -68600000,
+   "correct_value": -38600000
+  },
+  {
+   "company_id": "C05",
+   "page": 4,
+   "item": "REV_2025",
+   "doc_value": 880000000,
+   "correct_value": 925700000
+  },
+  {
+   "company_id": "C08",
+   "page": 2,
+   "item": "REV_2025",
+   "doc_value": 9600000000,
+   "correct_value": 14740000000
+  },
+  {
+   "company_id": "C08",
+   "page": 4,
+   "item": "OP_2025",
+   "doc_value": -2960000000,
+   "correct_value": -2478000000
+  },
+  {
+   "company_id": "C09",
+   "page": 4,
+   "item": "OP_2025",
+   "doc_value": -602500000,
+   "correct_value": -852200000
+  },
+  {
+   "company_id": "C09",
+   "page": 4,
+   "item": "REV_2024",
+   "doc_value": 1886000000,
+   "correct_value": 1713400000
+  },
+  {
+   "company_id": "C12",
+   "page": 2,
+   "item": "INV_2025",
+   "doc_value": 170000000,
+   "correct_value": 390000000
+  },
+  {
+   "company_id": "C13",
+   "page": 4,
+   "item": "REV_2025",
+   "doc_value": 1168000000,
+   "correct_value": 1459000000
+  },
+  {
+   "company_id": "C16",
+   "page": 4,
+   "item": "REV_2025",
+   "doc_value": 500000000,
+   "correct_value": 461000000
+  },
+  {
+   "company_id": "C17",
+   "page": 3,
+   "item": "REV_2025",
+   "doc_value": 7877000000,
+   "correct_value": 7061300000
+  },
+  {
+   "company_id": "C18",
+   "page": 3,
+   "item": "REV_2024",
+   "doc_value": 989000000,
+   "correct_value": 909000000
+  },
+  {
+   "company_id": "C22",
+   "page": 4,
+   "item": "REV_2025",
+   "doc_value": 3260000000,
+   "correct_value": 3679100000
+  },
+  {
+   "company_id": "C23",
+   "page": 2,
+   "item": "OP_2025",
+   "doc_value": 56500000,
+   "correct_value": 91300000
+  },
+  {
+   "company_id": "C23",
+   "page": 4,
+   "item": "REV_2025",
+   "doc_value": 480000000,
+   "correct_value": 676100000
+  },
+  {
+   "company_id": "C24",
+   "page": 3,
+   "item": "REV_2025",
+   "doc_value": 9900000000,
+   "correct_value": 9520000000
+  },
+  {
+   "company_id": "C26",
+   "page": 1,
+   "item": "REV_2026",
+   "doc_value": 7994900000,
+   "correct_value": 8760700000
+  },
+  {
+   "company_id": "C26",
+   "page": 5,
+   "item": "REVG_2026",
+   "doc_value": 12,
+   "correct_value": 26
+  },
+  {
+   "company_id": "C28",
+   "page": 4,
+   "item": "REVG_2025",
+   "doc_value": 85,
+   "correct_value": 93
+  },
+  {
+   "company_id": "C28",
+   "page": 4,
+   "item": "REV_2024",
+   "doc_value": 5232900000,
+   "correct_value": 4665700000
+  },
+  {
+   "company_id": "C29",
+   "page": 2,
+   "item": "REV_2025",
+   "doc_value": 520000000,
+   "correct_value": 484300000
+  },
+  {
+   "company_id": "C29",
+   "page": 4,
+   "item": "OP_2025",
+   "doc_value": -32000000,
+   "correct_value": -49800000
+  },
+  {
+   "company_id": "C33",
+   "page": 4,
+   "item": "REVG_2025",
+   "doc_value": 116,
+   "correct_value": 108
+  },
+  {
+   "company_id": "C34",
+   "page": 1,
+   "item": "INV_2025",
+   "doc_value": 5990000000,
+   "correct_value": 8720000000
+  },
+  {
+   "company_id": "C34",
+   "page": 3,
+   "item": "REV_2024",
+   "doc_value": 1253600000,
+   "correct_value": 1235600000
+  },
+  {
+   "company_id": "C36",
+   "page": 1,
+   "item": "INV_2025",
+   "doc_value": 3070000000,
+   "correct_value": 5810000000
+  },
+  {
+   "company_id": "C37",
+   "page": 4,
+   "item": "USERS_2025",
+   "doc_value": 100000,
+   "correct_value": 95801
+  },
+  {
+   "company_id": "C38",
+   "page": 4,
+   "item": "REV_2025",
+   "doc_value": 2186400000,
+   "correct_value": 2009500000
+  }
+ ],
+ "chart_mismatches": [
+  {
+   "company_id": "C03",
+   "page": 5,
+   "item": "CLIENTS_2026",
+   "doc_value": 10,
+   "correct_value": 30
+  },
+  {
+   "company_id": "C10",
+   "page": 4,
+   "item": "EMP_2024",
+   "doc_value": 16,
+   "correct_value": 13
+  },
+  {
+   "company_id": "C11",
+   "page": 6,
+   "item": "MAU_2026",
+   "doc_value": 92000,
+   "correct_value": 21791
+  },
+  {
+   "company_id": "C17",
+   "page": 4,
+   "item": "EMP_2025",
+   "doc_value": 23,
+   "correct_value": 42
+  },
+  {
+   "company_id": "C21",
+   "page": 5,
+   "item": "REV_2026",
+   "doc_value": 1445000000,
+   "correct_value": 1598100000
+  },
+  {
+   "company_id": "C25",
+   "page": 6,
+   "item": "REV_2024",
+   "doc_value": 2209000000,
+   "correct_value": 2028900000
+  },
+  {
+   "company_id": "C31",
+   "page": 5,
+   "item": "REV_2025",
+   "doc_value": 837000000,
+   "correct_value": 1742100000
+  },
+  {
+   "company_id": "C36",
+   "page": 5,
+   "item": "REV_2026",
+   "doc_value": 11860000000,
+   "correct_value": 11026000000
+  },
+  {
+   "company_id": "C40",
+   "page": 5,
+   "item": "EMP_2026",
+   "doc_value": 30,
+   "correct_value": 37
+  }
+ ],
+ "ineligible": [
+  {
+   "company_id": "C02",
+   "reason_code": "DOC_MISSING"
+  },
+  {
+   "company_id": "C03",
+   "reason_code": "PRIOR_SELECTED"
+  },
+  {
+   "company_id": "C04",
+   "reason_code": "TAX_ARREARS"
+  },
+  {
+   "company_id": "C05",
+   "reason_code": "DOC_MISSING"
+  },
+  {
+   "company_id": "C07",
+   "reason_code": "AGE_OVER"
+  },
+  {
+   "company_id": "C08",
+   "reason_code": "REVENUE_OVER"
+  },
+  {
+   "company_id": "C10",
+   "reason_code": "AGE_OVER"
+  },
+  {
+   "company_id": "C13",
+   "reason_code": "TAX_ARREARS"
+  },
+  {
+   "company_id": "C15",
+   "reason_code": "AGE_OVER"
+  },
+  {
+   "company_id": "C19",
+   "reason_code": "TAX_ARREARS"
+  },
+  {
+   "company_id": "C20",
+   "reason_code": "REVENUE_OVER"
+  },
+  {
+   "company_id": "C27",
+   "reason_code": "EXCLUDED_INDUSTRY"
+  },
+  {
+   "company_id": "C35",
+   "reason_code": "PRIOR_SELECTED"
+  }
+ ]
+}

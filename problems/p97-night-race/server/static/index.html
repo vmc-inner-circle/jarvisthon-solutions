@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>나이트 서킷 — 바이브컴퍼니 사내 레이싱</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; height: 100%; background: #05060a; color: #eee; font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; overflow: hidden; }
+  #view { display: block; width: 100vw; height: 100vh; }
+  #hud { position: fixed; left: 16px; top: 12px; font-size: 20px; font-weight: 700; text-shadow: 0 0 4px #000; white-space: pre; }
+  #sid { position: fixed; right: 14px; top: 12px; font-size: 13px; opacity: .7; }
+  #count { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 120px; font-weight: 900; pointer-events: none; text-shadow: 0 0 20px #000; }
+  .panel { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; background: rgba(5, 6, 10, .82); text-align: center; }
+  .panel h1 { font-size: 40px; margin: 0 0 8px; }
+  .panel p { margin: 2px; font-size: 17px; opacity: .9; }
+  .panel pre { font-size: 26px; background: #111827; padding: 8px 18px; border-radius: 8px; margin: 0 0 8px; user-select: all; }
+  button { font-size: 20px; padding: 12px 28px; border-radius: 10px; border: 0; background: #f5c542; color: #111; font-weight: 800; cursor: pointer; margin-top: 14px; }
+  #map { position: fixed; right: 14px; bottom: 14px; border-radius: 10px; }
+  kbd { background: #222; border: 1px solid #555; border-radius: 4px; padding: 1px 6px; }
+</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="hud"></div>
+<div id="sid"></div>
+<div id="count"></div>
+<canvas id="map" width="240" height="240"></canvas>
+<div id="intro" class="panel">
+  <h1>나이트 서킷</h1>
+  <p>기획팀 곽태환 팀장이 자비스에게 운전을 맡깁니다.</p>
+  <button id="start">레이스 시작</button>
+</div>
+<div id="result" class="panel" style="display:none"></div>
+<script type="module" src="/static/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+ "id": "p61",
+ "slug": "sms-verify",
+ "title": "문자 인증, 사람 손 없이 통과하기",
+ "author": "최수민",
+ "type": "T7",
+ "parts": {
+  "p61": {
+   "ask": "휴대폰 문자 인증을 사람 개입 없이 통과해 가입 확인 토큰을 낸다",
+   "difficulty": "초고급",
+   "answer": {
+    "token": "text"
+   },
+   "time_limit_sec": 300
+  }
+ }
+}
