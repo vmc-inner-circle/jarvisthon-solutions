@@ -4,7 +4,7 @@
 
 ## p63 · 초고급 — 휴대폰으로 걸려 오는 ARS 인증 전화를 사람 개입 없이 받아 가입 확인 토큰을 낸다
 
-푼 사람 10명
+푼 사람 11명
 
 ### 1. 4팀(하늘) · 15:20
 
@@ -45,3 +45,7 @@
 ### 10. 2팀(노랑) · 16:09
 
 > problems/p63-ars-verify/solve_mic.py 한 번 실행으로 자동 처리: 맥 마이크 녹음 시작(ffmpeg avfoundation) → 가입 폼에 팀원 번호 POST(ARS 전화 요청) → 아이폰이 손쉬운 사용의 '전화 자동 응답(3초)'으로 스스로 받아 스피커로 재생(설정은 아이폰 미러링으로 미리 변경) → 녹음을 mlx-whisper(tools/call-audio/listen.py)로 받아써 숫자 24자리 추출 → /verify 에 POST(요청 후 46.9초) → 가입 완료 화면의 토큰 추출. 사람은 전화를 받거나 듣거나 입력하지 않음. 완료 화면 HTML은 run/160842_03_verify.html, 녹음은 rec/mic12.wav.
+
+### 11. 9팀(민트) · 17:15
+
+> problems/p63-ars-verify/tools/solve.py로 가입 폼을 요청하고 맥의 iPhone 통화 알림을 axwatch와 findbtn.py로 확인해 click으로 7.7초 만에 자동 수락했습니다. BlackHole과 ffmpeg로 받은 ARS 음성을 로컬 Whisper로 전사해 24자리를 자동 입력하고 발급된 토큰을 추출했습니다.

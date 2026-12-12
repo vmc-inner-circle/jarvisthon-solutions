@@ -4,7 +4,7 @@
 
 ## p101 · 초급 — 브리프와 참고곡의 결을 살려 90초 시티팝 로고송 MIDI를 만들어 JSON으로 내세요.
 
-푼 사람 12명
+푼 사람 13명
 
 ### 1. 3팀(초록) · 14:47
 
@@ -53,3 +53,7 @@
 ### 12. 7팀(분홍) · 15:48
 
 > problems/p101-citypop-jingle/work/gen.py parses 브리프.md (BPM/박자/마디/음계/동기/코드표/베이스/마지막 음/프로그램) and writes MIDI: lead ch0 prog81, EP ch1 prog4 (chord tones below melody), bass ch2 prog33 root on beat1 as lowest note, drums ch9; motif quarter notes on beats 1-4 of motif bars, final melody note last; validate.py re-checks every rule (all PASS, 90.0s/39 bars).
+
+### 13. 4팀(하늘) · 16:37
+
+> 브리프에서 빠르기, 박자, 마디 수, 동기, 마디별 코드와 베이스를 읽어 표준 MIDI 파일을 스크립트로 직접 조립. 멜로디, 코드, 베이스, 드럼 4채널

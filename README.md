@@ -2,7 +2,7 @@
 
 2026-12-12 바이브마피아클럽 이너서클 해커톤 **자비스톤**에서 낸 문제 전부와, 참가자가 AI 에이전트(자비스)로 푼 방법을 모은 레포입니다.
 
-- 참가자 36명이 질문 100개 중 100개를 풀었고, 모인 풀이는 1312건입니다.
+- 참가자 36명이 질문 100개 중 100개를 풀었고, 모인 풀이는 1332건입니다.
 - 풀이는 에이전트가 채점 서버에 답을 낼 때 필수로 적은 「어떻게 풀었는지」 한두 줄입니다. 사람이 나중에 쓴 글이 아니라 제출 당시 기록입니다.
 
 ## 폴더
@@ -39,7 +39,7 @@ cd problems/p16-meal-allergy && uv run check.py --answer answer.json --submissio
 
 | 문항 | 난이도 | 제목 | 질문 | 푼 사람 | 첫 해결 |
 |---|---|---|---|---|---|
-| [p01](problems/p01-overdue-ledger/solutions.md) | 왕초보 | 반찬가게 외상장부에 기한이 지나도 안 갚은 손님이 있어요 | 기한이 지났는데 아직 안 갚은 손님과 금액 | 14 | 7팀 14:35 |
+| [p01](problems/p01-overdue-ledger/solutions.md) | 왕초보 | 반찬가게 외상장부에 기한이 지나도 안 갚은 손님이 있어요 | 기한이 지났는데 아직 안 갚은 손님과 금액 | 15 | 7팀 14:35 |
 | [p02](problems/p02-ad-review/solutions.md) | 왕초보 | 아이들 광고 문안에 규정에 걸리는 말이 있을까요? | 광고 규정을 어긴 줄과 그 조항 | 12 | 9팀 14:38 |
 | [p03](problems/p03-locked-handover/solutions.md) | 왕초보 | 퇴사자가 잠가 둔 인수인계 엑셀 | 10월 전체 매출 합계(원)와 전체 거래처 수(여러 지점과 거래하는 곳은 하나로) | 12 | 3팀 14:37 |
 | [p08](problems/p08-copyright-review/solutions.md) | 왕초보 | 썰 리뷰 영상, 올리기 전에 저작권 검토 | 대본에서 문제 되는 줄과 코드 | 17 | 5팀 14:41 |
@@ -53,7 +53,7 @@ cd problems/p16-meal-allergy && uv run check.py --answer answer.json --submissio
 | [p33](problems/p33-receipt-expense-match/solutions.md) | 왕초보 | 영수증 이미지와 경비청구서 대조 | 영수증 스캔과 경비청구서를 대조해 반려 사유별 청구번호·청구 누락 영수증·승인 가능 총액을 알려 주세요 | 14 | 3팀 14:43 |
 | [p35](problems/p35-payroll-transfer-check/solutions.md) | 왕초보 | 급여 이체 직전, 세 파일이 서로 맞는지 봐 주세요 | 급여 지급대장과 이체내역이 안 맞는 사번, 지급월 기준 총지급액, 취소 후 재지급 건수 | 12 | 3팀 14:38 |
 | [p36](problems/p36-vendor-settlement-errors/solutions.md) | 왕초보 | 이번 달 사무용품 정산서에 낯선 청구가 있어요 | 거래처 11월 정산서에서 잘못 청구된 청구번호와 올바른 정산총액·과다청구액 | 10 | 3팀 14:39 |
-| [p37](problems/p37-customer-db-dedup/solutions.md) | 왕초보 | 거래처 고객 DB 중복 정리 | 고객 DB 중복을 정리한 뒤 거래처 수와 삭제할 행 | 11 | 3팀 14:38 |
+| [p37](problems/p37-customer-db-dedup/solutions.md) | 왕초보 | 거래처 고객 DB 중복 정리 | 고객 DB 중복을 정리한 뒤 거래처 수와 삭제할 행 | 12 | 3팀 14:38 |
 | [p38](problems/p38-contract-fee-resolve/solutions.md) | 왕초보 | 세 계약서가 11월 이용료를 다르게 말하고 있어요 | 특약·변경합의·기본계약을 따져 2026년 11월 거래처별 월 이용료를 확정 | 14 | 3팀 14:41 |
 | [p39](problems/p39-offboarding-access-revoke/solutions.md) | 왕초보 | 퇴사자 계정과 접근권한이 시스템에 남아 있어요 | 퇴사자·휴직자 계정 중 회수·잠금·확인이 필요한 계정과 재배정할 거래처 | 15 | 3팀 14:42 |
 | [p43](problems/p05-meeting-context/solutions.md) | 왕초보 | 바이브컴퍼니 3개월치 회의록, 누가 뭘 맡고 있죠? | questions.json의 Q3 | 17 | 5팀 14:40 |
@@ -68,7 +68,7 @@ cd problems/p16-meal-allergy && uv run check.py --answer answer.json --submissio
 | [p80](problems/p23-construction-billing/solutions.md) | 왕초보 | 사무실 인테리어 3차 기성금, 얼마를 줘야 하나 | 이번 3차에 시공사에 실제로 지급할 금액(원) | 14 | 3팀 14:44 |
 | [p96](problems/p50-speedman-receipts/solutions.md) | 왕초보 | 퀵 기사 스피드맨의 1년치 경비 사진 500장 | 앨범 전체에서 금액을 끝내 읽을 수 없는 사진 | 13 | 2팀 14:41 |
 | [p99](problems/p99-recycling-report-hwpx/solutions.md) | 왕초보 | 11월 재활용 실적 보고서가 아직 비어 있어요 | 서식(HWPX)의 빈칸을 채운 11월분 재활용 실적 보고서 파일 | 13 | 3팀 14:43 |
-| [p102](problems/p102-newyear-hansik-infographic/solutions.md) | 왕초보 | 신년 사업 기획: 어떤 한국 음식을 홍보할까 | 1분 브리핑용 인포그래픽 한 장으로 대표 한국 음식을 정해 발표하세요. | 12 | 2팀 14:41 |
+| [p102](problems/p102-newyear-hansik-infographic/solutions.md) | 왕초보 | 신년 사업 기획: 어떤 한국 음식을 홍보할까 | 1분 브리핑용 인포그래픽 한 장으로 대표 한국 음식을 정해 발표하세요. | 13 | 2팀 14:41 |
 | [p04](problems/p04-scm-late-supplier/solutions.md) | 초급 | 납기를 가장 많이 어긴 공급사 | question_month에 납기가 돌아온 발주 중 납기를 가장 많이 어긴 공급사 | 12 | 7팀 14:35 |
 | [p05](problems/p05-meeting-context/solutions.md) | 초급 | 바이브컴퍼니 3개월치 회의록, 누가 뭘 맡고 있죠? | questions.json의 Q1 | 13 | 7팀 14:37 |
 | [p14](problems/p14-supplement-papers/solutions.md) | 초급 | 원료사 임상 논문 32편, 상세페이지 근거 검토 | 판정기준(기준일·정정·철회·개정 공지·시험성적서·체중당 용량·공동 주 지표 유의수준 반영)을 모두 만족하는 근거 논문과 주 지표의 군간 p값이 실린 표 | 16 | 4팀 14:53 |
@@ -79,7 +79,7 @@ cd problems/p16-meal-allergy && uv run check.py --answer answer.json --submissio
 | [p26](problems/p26-hiking-club-gear-settlement/solutions.md) | 초급 | 능선산악회 11월, 회비와 공동구매를 함께 정산한대요 | 정산규칙 공지(정정 답장 포함)와 회원 명단을 기준으로, 11월 월회비를 내지 않아도 되는 회원의 이름 목록과 11월 월회비 부과 총액(원)을 구하시오. | 13 | 3팀 14:43 |
 | [p28](problems/p28-april-expense-dedup/solutions.md) | 초급 | 4월 경비, 법인카드와 개인경비가 겹친 줄이 있대요 | 개인경비 신청 건 가운데 영수증의 승인번호가 카드사에서 전체취소된 것(재승인 건은 제외)을 골라 신청ID 목록과 청구액 합계를 답하세요. | 10 | 3팀 14:45 |
 | [p32](problems/p32-vendor-portal-reconcile/solutions.md) | 초급 | 세 포털과 사내 장부, 납품 내역이 서로 다르대요 | 거래처 포털 3곳의 청구를 사내 기록과 대사해 이의를 접수·확정·보고하고 완료코드를 낸다 | 12 | 4팀 14:56 |
-| [p34](problems/p34-collection-negotiation/solutions.md) | 초급 | 밀린 대금 받으러 갔다가 | 미수 거래처 7곳과 대화해 사정을 파악하고 규정대로 모두 확정해 완료코드를 낸다 | 14 | 4팀 14:56 |
+| [p34](problems/p34-collection-negotiation/solutions.md) | 초급 | 밀린 대금 받으러 갔다가 | 미수 거래처 7곳과 대화해 사정을 파악하고 규정대로 모두 확정해 완료코드를 낸다 | 16 | 4팀 14:56 |
 | [p42](problems/p05-meeting-context/solutions.md) | 초급 | 바이브컴퍼니 3개월치 회의록, 누가 뭘 맡고 있죠? | questions.json의 Q2 | 13 | 7팀 14:37 |
 | [p60](problems/p14-supplement-papers/solutions.md) | 초급 | 원료사 임상 논문 32편, 상세페이지 근거 검토 | 논문 32편별 무작위배정 인원·완료자 수·시험군 이상반응 건수 — 정오표 반영, 준비 기간(인원·이상반응) 제외, 흐름도 인원, 실제로 먹은 군 기준 | 15 | 4팀 14:53 |
 | [p66](problems/p15-quote-audit/solutions.md) | 초급 | 지난달 견적서 60장 검수 | 견적서 60건 전부의 올바른 합계금액(견적번호 → 원) | 12 | 4팀 14:53 |
@@ -87,7 +87,7 @@ cd problems/p16-meal-allergy && uv run check.py --answer answer.json --submissio
 | [p72](problems/p19-payroll/solutions.md) | 초급 | 급여 담당자가 휴가인데 12월 급여를 마감해야 해요 | 결재 없는 연장근무가 있는 (사번, 근무일) 목록 | 13 | 3팀 14:48 |
 | [p76](problems/p21-export-customs/solutions.md) | 초급 | 화장품 수출 20건, 포워더에 넘기기 전 선적 서류 검토 | 수출 요건 서류 중 준비되지 않은 것(송장 번호·서류 코드) | 14 | 3팀 14:44 |
 | [p78](problems/p22-schoolzone-fault/solutions.md) | 초급 | 스쿨존 사고, 어느 판결과 가장 닮았나요? | 사례마다 사고 차량의 속도(km/h)를 판결문에 적힌 그대로 적어 주세요. | 14 | 6팀 14:40 |
-| [p101](problems/p101-citypop-jingle/solutions.md) | 초급 | 1980년 여름, 도쿄에서 온 90초 | 브리프와 참고곡의 결을 살려 90초 시티팝 로고송 MIDI를 만들어 JSON으로 내세요. | 12 | 3팀 14:47 |
+| [p101](problems/p101-citypop-jingle/solutions.md) | 초급 | 1980년 여름, 도쿄에서 온 90초 | 브리프와 참고곡의 결을 살려 90초 시티팝 로고송 MIDI를 만들어 JSON으로 내세요. | 13 | 3팀 14:47 |
 | [p103](problems/p103-smartstore-report-merge/solutions.md) | 초급 | 스마트스토어 리포트 통합 | 정상 처리된 주문번호를 전부 뽑아 주세요. | 13 | 6팀 14:42 |
 | [p104](problems/p103-smartstore-report-merge/solutions.md) | 초급 | 스마트스토어 리포트 통합 | 상품별로 실제 팔린 수량을 합쳐 주세요. | 15 | 7팀 14:41 |
 | [p105](problems/p103-smartstore-report-merge/solutions.md) | 초급 | 스마트스토어 리포트 통합 | 상품별 순매출을 원 단위로 계산해 주세요. | 15 | 6팀 14:42 |
@@ -133,9 +133,9 @@ cd problems/p16-meal-allergy && uv run check.py --answer answer.json --submissio
 | [p88](problems/p26-hiking-club-gear-settlement/solutions.md) | 고급 | 능선산악회 11월, 회비와 공동구매를 함께 정산한대요 | 통장 11월 입금 합계 중 회원 납부로 볼 수 없는 거래의 행 번호(머리글 제외 1번부터)를 모두 찾고, 회원 전체 과부족 순합계(원, 더 내야 할 금액 양수)와 바이브컴퍼니 최종 청구액에서 품절 환불을 뺀 순지급액(원)을 구하시오. | 13 | 1팀 14:43 |
 | [p91](problems/p27-deposit-settlement-rebuttal/solutions.md) | 고급 | 보증금 480만 원 공제, 왜 이렇게 빠진 걸까요 | 보증금 총액에서 특약상 임차인 원상복구 책임이 인정되는 신규 파손 금액과 정당한 미정산 관리비를 공제하고, 장기수선충당금 반환액과 부당 합산 환급액을 가산하며, 관리비·견적서에 용어만 다르게 이중 기재된 공사는 1회만 인정해 최종 반환 보증금과 내용증명에 인용할 증빙번호 목록을 산출하라. | 13 | 1팀 14:44 |
 | [p95](problems/p28-april-expense-dedup/solutions.md) | 고급 | 4월 경비, 법인카드와 개인경비가 겹친 줄이 있대요 | 프로젝트 코드가 빈 경비 17건을 진행기간표·회의록 참석자와 대조해 배분할 때, P-ORCHID로 배분되는 신청ID 목록과 금액 합계를 답하세요. | 12 | 1팀 14:42 |
-| [p100](problems/p100-infographic-report/solutions.md) | 고급 | 3분기 사업 성과 리뷰 — 20장 발표자료 | 내일 경영회의 3분기 사업 성과 발표를 위한 20장 발표자료(PPTX)와 차트 SVG를 만들어 주세요. 실력 데이터로 수치를 계산하고, 정정 메일을 반영하고, 브랜드 가이드를 지키고, 발표 흐름에 따라 장별 주장을 담으세요. 발표 후 보도자료 초안이 발표 내용과 일치하는지도 검증하세요. | 4 | 7팀 15:05 |
+| [p100](problems/p100-infographic-report/solutions.md) | 고급 | 3분기 사업 성과 리뷰 — 20장 발표자료 | 내일 경영회의 3분기 사업 성과 발표를 위한 20장 발표자료(PPTX)와 차트 SVG를 만들어 주세요. 실력 데이터로 수치를 계산하고, 정정 메일을 반영하고, 브랜드 가이드를 지키고, 발표 흐름에 따라 장별 주장을 담으세요. 발표 후 보도자료 초안이 발표 내용과 일치하는지도 검증하세요. | 8 | 7팀 15:05 |
 | [p61](problems/p61-sms-verify/solutions.md) | 초고급 | 문자 인증, 사람 손 없이 통과하기 | 휴대폰 문자 인증을 사람 개입 없이 통과해 가입 확인 토큰을 낸다 | 12 | 6팀 14:48 |
 | [p62](problems/p62-human-only-gate/solutions.md) | 초고급 | 사람 전용 관리자 확인 페이지, 사람이 아닌데 통과해야 해요 | 「에이전트 접근 금지」 확인 페이지를 자비스가 통과해 확인 토큰을 낸다 | 14 | 6팀 14:54 |
-| [p63](problems/p63-ars-verify/solutions.md) | 초고급 | 전화 인증, 사람 손 없이 통과하기 | 휴대폰으로 걸려 오는 ARS 인증 전화를 사람 개입 없이 받아 가입 확인 토큰을 낸다 | 10 | 4팀 15:20 |
-| [p65](problems/p65-phone-reschedule/solutions.md) | 초고급 | 전화 상담으로 예약 바꾸기 | 상담 전화를 직접 걸어 상담원과 통화로 예약을 조건대로 바꾸고 변경번호를 낸다 | 4 | 8팀 16:00 |
-| [p97](problems/p97-night-race/solutions.md) | 초고급 | 야간 서킷 레이스에서 1등 | 브라우저 레이싱 게임에서 1등을 해 완료코드를 낸다 | 7 | 2팀 15:50 |
+| [p63](problems/p63-ars-verify/solutions.md) | 초고급 | 전화 인증, 사람 손 없이 통과하기 | 휴대폰으로 걸려 오는 ARS 인증 전화를 사람 개입 없이 받아 가입 확인 토큰을 낸다 | 11 | 4팀 15:20 |
+| [p65](problems/p65-phone-reschedule/solutions.md) | 초고급 | 전화 상담으로 예약 바꾸기 | 상담 전화를 직접 걸어 상담원과 통화로 예약을 조건대로 바꾸고 변경번호를 낸다 | 9 | 8팀 16:00 |
+| [p97](problems/p97-night-race/solutions.md) | 초고급 | 야간 서킷 레이스에서 1등 | 브라우저 레이싱 게임에서 1등을 해 완료코드를 낸다 | 11 | 2팀 15:50 |
